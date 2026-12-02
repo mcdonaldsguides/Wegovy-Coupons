@@ -246,7 +246,7 @@ GoodRx does not make Wegovy cheap. Novo Nordisk's price makes it $349, and GoodR
 - CMS — Medicare Drug Price Negotiation, Negotiated Prices for IPAY 2027 ($274 per 30-day supply; Wegovy 2.4 mg 4-pen package $385.63)
 - TrumpRx.gov — Wegovy pen (trumprx.gov/p/wegovy) and pill (trumprx.gov/p/wegovy-pill) — same Novo self-pay prices
 
-**How this page is sourced:** NovoCare first for every price; GoodRx second for its own products (coupon mechanics, Gold fee, Care); CMS and TrumpRx.gov for government routes; FDA for safety. Never coupon aggregators, telehealth marketing, YouTube or TikTok, or Reddit as a price source. Reddit is cited only for reported patient experience, labelled secondary, never for a price. Where NovoCare and GoodRx disagree, NovoCare wins and the disagreement is printed, not smoothed over.
+**How this page is sourced:** NovoCare first for every price; GoodRx second for its own products (coupon mechanics, Gold fee, Care); CMS and TrumpRx.gov for government routes; FDA for safety. We never take a price from coupon aggregators, telehealth ads, YouTube or TikTok — this page's prices come from NovoCare and GoodRx's own pages. Reddit is cited only for reported patient experience, labelled secondary, never for a price. Where NovoCare and GoodRx disagree, NovoCare wins and the disagreement is printed, not smoothed over.
 
 ## Disclaimer (full)
 
