@@ -22,6 +22,21 @@ from (they still contain the internal [VERIFY BEFORE PUBLISH] blocks,
 linking notes and verification logs — those are source material, not
 published pages).
 
+## Trust pages
+
+| Page | File |
+|---|---|
+| About | `about/index.html` |
+| How We Check Prices | `how-we-check-prices/index.html` |
+| Medical Review Policy | `medical-review-policy/index.html` |
+| Corrections | `corrections/index.html` |
+| Disclaimer | `disclaimer/index.html` |
+
+Sources in `wegovy-site-build/trust/`; built by the same `build.py` so a
+rebuild keeps them. No FAQ schema on trust pages (they have no FAQs).
+Author/reviewer names are still `[FULL NAME]` / `[PharmD]` placeholders —
+only the owner can supply real people.
+
 ## Design
 
 Emerald & Cream (owner-picked): Deep Green `#123F31`, Emerald `#047857`,
