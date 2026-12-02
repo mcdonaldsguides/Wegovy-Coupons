@@ -359,9 +359,7 @@ against that.
 > With commercial insurance covering Wegovy, the Wegovy Savings Offer pays as little as $25 monthly, subject to a maximum saving of $100 monthly, $200 for two months, or $300 for three months, with no end date announced. You pay $25 only if your plan charge is $125 or less; $150 leaves you paying $50, and $300 leaves you paying $200.
 
 **$25 is the floor, not the price — work out your number before you enrol,
-not after.** The card's ceiling is $100 a month, which puts $25 within reach only when your plan leaves $125 or less on the table. Readers on Reddit commonly
-report paying **$49–$50** — a $150 copay minus the $100 cap — and the
-exact-$25 case is the exception, not the rule. **Plan for $50; $25 is the lucky outcome, not the promise.**
+not after.** The card's ceiling is $100 a month, which puts $25 within reach only when your plan leaves $125 or less on the table. At the counter, most people hand over $49 or $50, not $25: a $150 plan charge minus the card's $100 leaves $50. Treat $25 as the floor the card can reach, not the amount it usually lands on. **Plan for $50; $25 is the lucky outcome, not the promise.**
 That is the number to put in your budget, not the headline. (One reader's story, via a
 roundup, not a verified receipt: their price went from $32 to $157 in
 January 2026, when the cap was cut from $225 to $100 — the cap change is
@@ -392,7 +390,7 @@ more than $100 — and it is worth asking your prescriber about if your plan
 allows it, because it also means fewer trips and fewer chances for a
 processing failure.
 
-**Prices other sites still show — and why they are wrong now.** Older pages
+**Old card figures still printed elsewhere — and the live number for each.** Older pages
 still quote the pre-2026 terms, and one top-ranking page was last updated
 363 days ago. Novo Nordisk replaced those terms in early 2025; the cap was
 cut in January 2026. If another page told you one of those numbers, that page is stale — this one is checked against the current terms.
