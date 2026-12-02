@@ -22,13 +22,8 @@ page links to it instead of rebuilding it.
 
 ## [VERIFY BEFORE PUBLISH] — blocking items (do not publish until each is cleared)
 
-1. **Author + medical reviewer names.** The byline below carries `[FULL NAME]`
-   placeholders. Fill with real, verifiable people only — never invent a
-   clinician or a stock-photo author. If no reviewer is named yet, keep the
-   honest interim line ("The medical statements on this page have not yet
-   been reviewed by a licensed clinician") and do not claim review. Trust
-   pages must exist before publish: `/about/`, `/how-we-check-prices/`,
-   `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+1. **Author byline — RESOLVED Dec 3, 2026 (owner decision).** The byline is "By the wgvcoupons.us team" — no invented person, no stock-photo author. No clinician review is claimed anywhere on the site, and there is no "not yet reviewed" line: the site is an independent informational website, and personal medical questions go to the reader's doctor, prescriber or pharmacist (see /medical-review-policy/). Trust pages exist: `/about/`, `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+
 2. **BIN 019158 / PCN CNRX are NOT printed on any current official terms page
    we could read.** WegovyTerms.com refers only to "the BIN/PCN/GRP/ID found
    on the Savings Offer." The numbers are consistently reported by third
@@ -100,16 +95,8 @@ page links to it instead of rebuilding it.
 
 # Wegovy Savings Card: Pay as Little as $25 a Month With Covered Commercial Insurance — How to Enrol, Use It, and Fix It When It Fails
 
-**By [FULL NAME], Wegovy savings researcher · Price-checked December 3, 2026
-against NovoCare and WegovyTerms.com · [FULL NAME], PharmD, reviewed the
-medical statements on this page on [DATE] — prices, caps, phone numbers and
-billing codes were verified by [FULL NAME] against NovoCare terms on
-December 3, 2026; the reviewer does not sign off prices.**
-*[If no reviewer is named yet, replace the second line with: "The medical
-statements on this page have not yet been reviewed by a licensed clinician —
-see our medical-review policy."]*
-[FULL NAME] researches prescription-drug prices and insurance eligibility for
-wgvcoupons.us. [He/She/They] do[es] not prescribe, dispense or sell medicine,
+**By the wgvcoupons.us team · Price-checked December 3, 2026 against NovoCare and WegovyTerms.com.**
+Prices, caps, phone numbers and billing codes were verified by the wgvcoupons.us team against NovoCare terms on December 3, 2026. The team researches prescription-drug prices and insurance eligibility. We do not prescribe, dispense or sell medicine, and we are not your prescriber or pharmacist. This site is an independent informational website — not medical advice. For personal medical questions, talk to your doctor, prescriber or pharmacist.
 and [is/are] not your prescriber or pharmacist. Prices on this page come from
 the official pages listed under Sources; where sources disagree, this page
 shows both sides instead of picking one.
