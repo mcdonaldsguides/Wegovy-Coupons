@@ -38,13 +38,8 @@ at all? 7. Is this offer a scam? 8. What do I do this week?
 
 ## [VERIFY BEFORE PUBLISH] — blocking items (do not publish until each is cleared)
 
-1. **Author + medical reviewer names.** The byline below carries `[FULL NAME]`
-   placeholders. Fill with real, verifiable people only — never invent a
-   clinician or a stock-photo author. If no reviewer is named yet, keep the
-   honest interim line ("The medical statements on this page have not yet
-   been reviewed by a licensed clinician") and do not claim review. Trust
-   pages must exist before publish: `/about/`, `/how-we-check-prices/`,
-   `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+1. **Author byline — RESOLVED Dec 3, 2026 (owner decision).** The byline is "By the wgvcoupons.us team" — no invented person, no stock-photo author. No clinician review is claimed anywhere on the site, and there is no "not yet reviewed" line: the site is an independent informational website, and personal medical questions go to the reader's doctor, prescriber or pharmacist (see /medical-review-policy/). Trust pages exist: `/about/`, `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+
 2. **PAP live-browser check.** Wegovy's absence from Novo Nordisk's 2026
    Patient Assistance Program product list rests on six convergent dated
    list-checks (Dose GLP-1 Nov 17, RefillMath Nov 1, Metabolic Moms Oct,
@@ -115,17 +110,9 @@ at all? 7. Is this offer a scam? 8. What do I do this week?
 
 # Wegovy Without Insurance: What a Full Year Costs When Your Plan Won't Pay — $3,888 Pen, $3,338 Pill
 
-**By [FULL NAME], Wegovy savings researcher · Prices checked December 3, 2026
-on NovoCare · [FULL NAME], PharmD, reviewed the medical statements on
-this page on [DATE] — see what that review covers.**
-*[If no reviewer is named yet, replace the second line with: "The medical
-statements on this page have not yet been reviewed by a licensed clinician —
-see our medical-review policy."]*
-[FULL NAME] researches prescription-drug prices and insurance eligibility for
-wgvcoupons.us. [He/She/They] do[es] not prescribe, dispense or sell medicine,
-and [is/are] not your prescriber or pharmacist. Prices on this page come from
-the official pages listed under Sources; where sources disagree, this page
-shows both sides instead of picking one.
+**By the wgvcoupons.us team · Prices checked December 3, 2026 on NovoCare.**
+The wgvcoupons.us team researches prescription-drug prices and insurance eligibility. We do not prescribe, dispense or sell medicine, and we are not your prescriber or pharmacist. This site is an independent informational website — not medical advice. For personal medical questions, talk to your doctor, prescriber or pharmacist.
+Prices on this page come from the official pages listed under Sources; where sources disagree, this page shows both sides instead of picking one.
 
 > A year of Wegovy without insurance costs $3,888 for the pen if the $199 intro applies — $199 a month for the first two 0.25 mg or 0.5 mg fills, then $349 a month — or $3,338 for the pill rising to 9 mg. The $199 pen price ends December 31, 2026. Prices checked December 3, 2026 on NovoCare.
 
