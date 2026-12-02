@@ -866,8 +866,7 @@ re-check on January 1, 2027.
 price, rule and phone number; NovoReimburse.com for the mail-in route;
 CMS for government routes; FDA for safety and scams. Never coupon
 aggregators, telehealth marketing, YouTube or TikTok, or Reddit as a price
-source. Reddit is cited only for reported patient experience ("readers on
-Reddit commonly report…"), never for a price. BIN 019158 / PCN CNRX are
+source. Reddit appears here only as reported experience — what the counter felt like, what the pharmacy asked for — never as the source of a price. BIN 019158 / PCN CNRX are
 framed as printed on the card, not as officially published figures (see
 [VERIFY BEFORE PUBLISH] item 2).
 
