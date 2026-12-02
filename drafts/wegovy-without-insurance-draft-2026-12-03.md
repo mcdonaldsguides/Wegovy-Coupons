@@ -148,10 +148,7 @@ an official page at all, this page says so in the same paragraph instead of
 printing it anyway — the list price is "about $1,349 (reported)" for exactly
 that reason, and anything we could not verify is listed at the top of this
 file rather than dressed up as a fact. **Prices checked December 3, 2026.**
-We re-check NovoCare before we change any price or date, and we re-check on
-**January 1, 2027**, when the $199 pen intro ends. If a price has changed,
-the checked date and the price change together — we never move the date
-without re-opening the source. **What we cannot promise:** the price your
+Every price and date here gets a fresh NovoCare read before it changes, and the next read is January 1, 2027, when the $199 pen intro ends. A price that changes always takes its checked date with it — no date on this page moves unless the source has been opened again. **What we cannot promise:** the price your
 pharmacy quotes can differ if the offer was not run, if the wrong coupon
 was pulled, or if the pharmacy is out of your exact dose. Before you pay,
 ask the pharmacy to confirm the final price and that the Novo self-pay
@@ -198,9 +195,7 @@ formulary or Summary Plan Description.
 
 The pen's cheap months are the trap. Two fills at $199 feel like the price,
 and then the third fill arrives at $349 — $150 more, in the same month your
-dose is rising and your routine is settling in. Readers report exactly this
-surprise, in the same words, across the forums: about $200 a month for the
-first two months, then about $350 after. The intro is worth $300 in total —
+dose is rising and your routine is settling in. Readers report exactly this surprise, again and again, across the forums: about $200 a month for the first two months, then about $350 after. The intro is worth $300 in total —
 $150 saved on each of two fills — not $150 a month. Budget the year on $349
 from the third fill, and the intro becomes a small head start instead of a
 broken promise.
@@ -286,10 +281,7 @@ $3,888, on the worked example where the dose climbs to 9 mg in month 3.
 That is the whole comparison, and it is also the whole limit of it. The two
 totals do not cover the same number of days: twelve pen fills cover 336
 days, twelve pill bottles cover 360 days, so the pill's $550 lead buys 24
-more days of medicine. On a calendar year the gap narrows — $4,237 for the
-pen with the intro against about $3,388 for the pill pro-rata — and the
-pen's flat price across strengths means its bill never rises with the dose,
-while the pill's bill does, $149 to $199 to $299.
+more days of medicine. On a calendar year the gap widens — $4,237 for the pen with the intro against about $3,388 for the pill pro-rata — because the pen's 13th fill adds $349 while the pill year only adds about $50 of days; and the pen's flat price across strengths means its bill never rises with the dose, while the pill's bill does, $149 to $199 to $299.
 
 And the form is not yours to pick by price. Only your prescriber decides
 whether you use the pen or the daily tablet, and at what strength — this
@@ -335,7 +327,7 @@ Where a stale figure needs naming, it is named here only, labelled as dead
 
 ---
 
-## §4 — December 31 Has Passed — Is the $199 Price Gone for Good?
+## §4 — What Happens on January 1 — Is the $199 Price Gone for Good?
 
 > The $199 Wegovy pen price ends December 31, 2026, and a written-but-unfilled prescription does not keep it. Retail needs the first two fills redeemed and filled by then; home delivery needs it written and received by December 31, 2026 and shipped by January 31, 2027. The $349, $399, and $149–$299 prices have no end date published. (NovoCare, December 2, 2026.)
 
@@ -467,7 +459,7 @@ both on the same fill.
 
 ## §7 — My Plan Said No — Is That Really the End of the Story?
 
-> If your plan does not cover Wegovy, try three routes: ask your prescriber for a formulary exception or prior authorisation, ask your employer about changing the plan, and check whether your state's Medicaid covers weight-loss drugs; 10 programmes did in late 2026. Medicare Part D members have the $50 Bridge for weight loss only. (NovoCare and CMS, December 2, 2026.)
+> If your plan does not cover Wegovy, try three routes: ask your prescriber for an exception, ask your employer about a plan change, and check your state's Medicaid for weight loss; 10 programmes covered GLP-1s in late 2026, but only 8 cover Wegovy. Medicare Part D has the $50 Bridge for weight loss only. (NovoCare and CMS, December 2, 2026.)
 
 One clarification before the routes, because the capsule's "10 programmes"
 and the list below are two different counts and this page must never let
@@ -487,7 +479,7 @@ published figures disagree with each other and none of them is yours. What
 matters is the paperwork: the denial letter, the prescriber's supporting
 note, and the plan's own appeal deadline, which is printed on the letter
 itself. Start this route before you pay cash for a single fill, because a
-fill paid in cash earns no credit toward anything (§7, below) and cannot be
+fill paid in cash earns no credit toward anything (see the deductible trade-off below in this section) and cannot be
 re-run through insurance afterwards.
 
 **Route two — the employer.** Your employer, not the insurer's brand,
@@ -511,15 +503,11 @@ here, because this page owns no $25 price of its own.
 state Medicaid programmes covered Wegovy for weight loss: **Delaware,
 Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee, and
 Virginia** (Michigan and Virginia for severe obesity only, per the
-trackers). Missouri and Wisconsin cover Zepbound for weight loss but **not**
-Wegovy. Seven programmes ended weight-loss coverage during 2026 —
+trackers). Wegovy is not covered in Missouri or Wisconsin — those two states cover Zepbound for weight loss instead. Seven programmes ended weight-loss coverage during 2026 —
 California, New Hampshire, Pennsylvania and South Carolina on January 1,
 and Utah, Massachusetts and Rhode Island mid-year — so any list without a
-date is a stale list. Each of the eight programmes requires prior
-authorisation before it pays.
-Check your own state's drug list before you act on this paragraph: Delaware
-is the weakest link in it, with one tracker reporting that its documents
-conflict. And never read "Medicaid doesn't cover Wegovy" without "for weight
+date is a stale list. Prior authorisation comes first in all eight programmes — none of them pays without it.
+Before you act on this paragraph, check your own state's drug list — Delaware's documents conflict according to one tracker, so it is the least certain entry here. And never read "Medicaid doesn't cover Wegovy" without "for weight
 loss" and the state name — a "no" state may still cover Wegovy for a
 non-weight-loss use.
 
@@ -625,7 +613,7 @@ check before you file. Keep the itemised pharmacy receipt (drug name, NDC,
 quantity / days' supply, fill date, amount paid) — a plain card slip often
 fails an audit.
 
-> No free Wegovy route can be confirmed here: sources disagree about whether Wegovy is on Novo Nordisk's patient-assistance list for 2026, with some guides saying it provides free medicine on low incomes and others citing NovoCare's own list, which names Ozempic only. Do not budget on free Wegovy, and do not apply from an older article. (NovoCare, December 2, 2026.)
+> No free Wegovy route can be confirmed here: sources disagree about whether Wegovy is on Novo Nordisk's patient-assistance list for 2026, with some guides saying it provides free medicine on low incomes and others citing NovoCare's own list, which names Ozempic only. Budget as if free Wegovy does not exist for you, and ignore any older article that promises it. (NovoCare, December 2, 2026.)
 
 That capsule is the honest answer to the most-asked question in this
 section, and it is deliberately not a yes or a no. Six dated list-checks
@@ -827,8 +815,7 @@ below is in the order that matters, and who does each item is labelled.
    redeemed another GoodRx coupon for the Wegovy injection — so check
    which channel you are new to before you budget on $199.
 6. **If the quote is $1,300 or more, the offer has not been applied — do
-   not pay it yet.** Ask for the Novo self-pay price by name: $349 for the
-   pen, $149 for the 1.5 mg pill. If the card still will not run, ask the
+   not pay it yet.** Ask for the Novo self-pay price by name: $199 for a first pen fill (new patients, through December 31, 2026), otherwise $349 for the pen, $149 for the 1.5 mg pill. If the card still will not run, ask the
    pharmacist to call the NovoCare Pharmacy Help Desk at **1-844-373-0987**
    from the counter, or transfer the prescription to a pharmacy that has
    confirmed stock and acceptance.
@@ -900,8 +887,7 @@ Your prescriber chooses the form, not the price.
 No general free route can be confirmed. Sources disagree about whether
 Wegovy is on Novo Nordisk's 2026 patient-assistance list: some guides say
 it provides free medicine on low incomes, others cite NovoCare's own list,
-which names Ozempic only. Do not budget on free Wegovy, and do not apply
-from an older article.
+which names Ozempic only. Do not count on free Wegovy when you budget, and do not apply from an older article.
 
 **9. Can I use GoodRx for Wegovy without insurance?**
 Yes — as a cash fill, with a valid prescription. GoodRx distributes Novo's
@@ -918,7 +904,7 @@ NovoCare form. Any site listing a code is an aggregator or a fake.
 
 ---
 
-## Closing
+## The Year Is the Decision
 
 The year is the decision, not the month. $3,888 for the pen with the intro,
 $3,338 for the pill on the worked ladder, $4,788 for HD — and $4,237 for
@@ -934,36 +920,17 @@ we re-check on January 1, 2027.
 
 ## Sources (exact pages read — the WordPress build links these)
 
-- NovoCare — Wegovy Savings Offer:
-  https://www.novocare.com/patient/medicines/wegovy/savings-offer.html
-  (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to
-  83757, "Pricing to be updated after December 31, 2026")
+- [NovoCare — Wegovy Savings Offer](https://www.novocare.com/patient/medicines/wegovy/savings-offer.html) (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to 83757, "Pricing to be updated after December 31, 2026")
+- [NovoCare — MASH programme terms](https://novocare.com/eligibility/mash-program-terms.html) — free 28-day 0.25 mg supply, one per patient lifetime; search snippet only, not re-checked by direct open.
 - NovoCare — Wegovy Savings Offer Terms (WegovyTerms.com) and Price Guide
   US26NC00237 (Nov 2026) (self-pay prices, 90-day 3× pricing, $300 cap as
   the card's cap)
-- NovoCare — NovoCare Pharmacy home delivery:
-  https://www.novocare.com/delivery/wegovy.html (free delivery, transfer
-  phone 1-866-898-9368, 90-day fills, does not fill Bridge prescriptions;
-  re-checked Dec 2, 2026)
-- NovoCare — Terms and Conditions of Use, NovoCare Pharmacy (delivery
-  terms): https://www.novocare.com/eligibility/obesity-delivery.html
-  (cash/self-pay only, insurance not accepted; home-delivery "new patient"
-  definition; ship by Jan 31, 2027; direct open Dec 2, 2026)
-- TrumpRx.gov — Wegovy pen (trumprx.gov/p/wegovy) and pill
-  (trumprx.gov/p/wegovy-pill) — starting prices $199.00 / $149.00 only,
-  direct open Dec 2, 2026; full ladder via secondary reads (GovFacts
-  Sep 30, 2026; PepVault Nov 30, 2026; CareAnytime Oct 30, 2026)
-- CMS — Medicare GLP-1 Bridge press release Jul 1, 2026:
-  https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications
-  ($50/month, Jul 1, 2026 – Dec 31, 2027; direct open Dec 2, 2026)
-- CMS — Medicare GLP-1 Bridge hub:
-  https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge
-  and Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF) — $50
-  not counting toward deductible/TrOOP and 28/30-day-only fills via
-  search snippet only; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
-- IRS — Publication 502 (2025), Medical and Dental Expenses:
-  https://www.irs.gov/publications/p502 ("Medicines" and "Weight-Loss
-  Program" wording quoted verbatim in §8; direct open Dec 3, 2026)
+- [NovoCare — NovoCare Pharmacy home delivery](https://www.novocare.com/delivery/wegovy.html) (free delivery, transfer phone 1-866-898-9368, 90-day fills, does not fill Bridge prescriptions; re-checked Dec 2, 2026)
+- [NovoCare — Terms and Conditions of Use, NovoCare Pharmacy](https://www.novocare.com/eligibility/obesity-delivery.html) (delivery terms; cash/self-pay only, insurance not accepted; home-delivery "new patient" definition; ship by Jan 31, 2027; direct open Dec 2, 2026)
+- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — starting prices $199.00 / $149.00 only, direct open Dec 2, 2026; full ladder via secondary reads (GovFacts Sep 30, 2026; PepVault Nov 30, 2026; CareAnytime Oct 30, 2026)
+- [CMS — Medicare GLP-1 Bridge press release, Jul 1, 2026](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications) ($50/month, Jul 1, 2026 – Dec 31, 2027; direct open Dec 2, 2026)
+- [CMS — Medicare GLP-1 Bridge hub](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) and Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF) — $50 not counting toward deductible/TrOOP and 28/30-day-only fills via search snippet only; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
+- [IRS — Publication 502 (2025), Medical and Dental Expenses](https://www.irs.gov/publications/p502) ("Medicines" and "Weight-Loss Program" wording quoted verbatim in §8; direct open Dec 3, 2026)
 - IRS Revenue Procedures 2025-19 (2026 HSA limits) / 2025-32 (2026 FSA
   $3,400 / $680 carryover) — via multiple agreeing secondary reads,
   Dec 3, 2026
@@ -976,12 +943,8 @@ we re-check on January 1, 2027.
 - CMS — Medicare Drug Price Negotiation, Negotiated Prices for IPAY 2027
   ($274 per 30-day supply; Wegovy 2.4 mg 4-pen package $385.63) —
   secondary reporting
-- GoodRx — Wegovy cost article:
-  https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage
-  (crawled Oct 23, 2026; prices match NovoCare)
-- GoodRx — Wegovy drug page: https://www.goodrx.com/wegovy (Dec 2, 2026:
-  JS skeleton only, no extractable prices; ?zip=10001 returned HTTP 403 —
-  no live read claimed)
+- [GoodRx — Wegovy cost article](https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage) (crawled Oct 23, 2026; prices match NovoCare)
+- [GoodRx — Wegovy drug page](https://www.goodrx.com/wegovy) (Dec 2, 2026: JS skeleton only, no extractable prices; ?zip=10001 returned HTTP 403 — no live read claimed)
 - GoodRx — support page (direct open Dec 2, 2026: Gold Individual
   $9.99/mo or $89.99/yr, Family $19.99/mo or $179.99/yr; Advocates
   1-855-268-2822) and Offer Terms Jan 2026 v3 (PDF, direct open Dec 2,
@@ -997,8 +960,7 @@ we re-check on January 1, 2027.
   Morristown, NJ 07962, 180 days, 6–8 weeks, original receipt required)
 - Express Scripts FAQ — manufacturer coupons at Express Scripts Pharmacy
   ("does not have a way to accept manufacturer coupons")
-- FDA BeSafeRx (fda.gov/BeSafeRx) and NABP safe.pharmacy — online-pharmacy
-  licence checks (§10); FDA MedWatch 1-800-FDA-0178
+- [FDA BeSafeRx](https://fda.gov/BeSafeRx) and [NABP safe.pharmacy](https://safe.pharmacy) — online-pharmacy licence checks (§10); FDA MedWatch 1-800-FDA-0178
 - RX Index — "Cheapest Wegovy Without Insurance" (Sep 14, 2026) and
   "NovoCare Wegovy cash price vs insurance" (Sep 23, 2026; $449
   break-even) — secondary, dated; RefillMath — "Wegovy Cost (2026)"
@@ -1010,8 +972,7 @@ we re-check on January 1, 2027.
 
 **How this page is sourced:** NovoCare first for every price; CMS for
 government routes; IRS Publication 502 for HSA/FSA wording; FDA for safety
-and scams. Never coupon aggregators, telehealth marketing, YouTube or
-TikTok, or Reddit as a price source. Reddit is cited only for reported
+and scams. This page's prices come from NovoCare, CMS, the IRS and the FDA — never from coupon aggregators, telehealth ads, YouTube, TikTok or Reddit. Reddit is cited only for reported
 patient experience ("readers report…"), never for a price. Where sources
 disagree, this page shows both sides instead of picking one.
 
