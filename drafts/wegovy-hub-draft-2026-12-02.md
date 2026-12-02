@@ -13,13 +13,8 @@ blocker live-checks). Outline: `~/workspace/wegovy-hub-outline-2026-12-02.md`
 
 ## [VERIFY BEFORE PUBLISH] — blocking items (do not publish until each is cleared)
 
-1. **Author + medical reviewer names.** The byline below carries `[FULL NAME]`
-   placeholders. Fill with real, verifiable people only — never invent a
-   clinician or a stock-photo author. If no reviewer is named yet, keep the
-   honest interim line ("This page has not yet been medically reviewed") and
-   do not claim review. Trust pages must exist before publish: `/about/`,
-   `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`,
-   `/disclaimer/`.
+1. **Author byline — RESOLVED Dec 3, 2026 (owner decision).** The byline is "By the wgvcoupons.us team" — no invented person, no stock-photo author. No clinician review is claimed anywhere on the site, and there is no "not yet reviewed" line: the site is an independent informational website, and personal medical questions go to the reader's doctor, prescriber or pharmacist (see /medical-review-policy/). Trust pages exist: `/about/`, `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+
 2. **PAP paragraph (§6 "I can't afford $149").** Wegovy's absence from Novo's
    2026 PAP list is resolved by convergence (4 dated checkers citing the
    Jan 1, 2026 official list), but NO official PAP page was read directly —
@@ -62,17 +57,8 @@ blocker live-checks). Outline: `~/workspace/wegovy-hub-outline-2026-12-02.md`
 
 # Wegovy Coupons: What You'll Actually Pay — $25 With Covered Insurance, or $349 Self-Pay
 
-**By [FULL NAME], Wegovy savings researcher · Price-checked December 2, 2026
-against NovoCare · [FULL NAME], PharmD, reviewed the medical statements on
-this page on [DATE] — see what that review covers.**
-*[If no reviewer is named yet, replace the second line with: "The medical
-statements on this page have not yet been reviewed by a licensed clinician —
-see our medical-review policy."]*
-[FULL NAME] researches prescription-drug prices and insurance eligibility for
-wgvcoupons.us. [He/She/They] do[es] not prescribe, dispense or sell medicine,
-and [is/are] not your prescriber or pharmacist. Prices on this page come from
-the official pages listed under Sources; where sources disagree, this page
-shows both sides instead of picking one.
+**By the wgvcoupons.us team · Price-checked December 2, 2026 against NovoCare.**
+The wgvcoupons.us team researches prescription-drug prices and insurance eligibility. We do not prescribe, dispense or sell medicine, and we are not your prescriber or pharmacist. Prices on this page come from the official pages listed under Sources; where sources disagree, this page shows both sides instead of picking one. This site is an independent informational website — not medical advice. For personal medical questions, talk to your doctor, prescriber or pharmacist.
 
 > With commercial insurance that covers Wegovy, Novo Nordisk's Wegovy Savings Offer can lower your copay to as little as $25 a month, because the card pays at most $100 a month. You pay $25 only if your plan's remaining charge is $125 or less; a $150 charge leaves you paying $50. Prices checked December 2, 2026 against NovoCare.
 
