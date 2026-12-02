@@ -52,6 +52,11 @@ blocker live-checks). Outline: `~/workspace/wegovy-hub-outline-2026-12-02.md`
 10. **Robots/crawl (site setup, not copy).** Allow OAI-SearchBot,
     PerplexityBot, GPTBot, Google-Extended, ClaudeBot, Bingbot; submit to
     Search Console and Bing Webmaster Tools.
+11. **BIN/PCN sourcing (added Dec 3, 2026, Hub review Issue 3).** BIN 019158 /
+    PCN CNRX are framed on this page as "as printed on your card" — they are
+    NOT printed on any current official terms page we could read. Tracked on
+    the Savings Card draft's verify item 2; see that item before claiming the
+    numbers from an official source.
 
 ---
 
@@ -231,9 +236,7 @@ in the card instead (text SAVE to 83757, or the NovoCare form), then take the
 offer to the pharmacy.** There is nothing to type at a checkout, because
 Wegovy is not sold on wegovy.com — so there is no checkout where a code
 could be typed in. The pharmacy processes the card by BIN, PCN, group and
-member ID (BIN 019158, PCN CNRX — the pharmacist will know these numbers;
-the stale enrolment number 81627 you may see on older pages is superseded,
-use 83757).
+member ID (BIN 019158 and PCN CNRX, as printed on your card — the pharmacy runs the card by these numbers; the stale enrolment number 81627 you may see on older pages is superseded, use 83757).
 
 The fakes, briefly — the full treatment is in §10. %-off "codes" on
 aggregator sites (one site advertises "15% off" and lists 18 codes; another
@@ -364,12 +367,7 @@ totals, never the drug price alone.
 
 > Medicare, Medicaid, VA, DOD, and TRICARE enrollees cannot use the $25 Wegovy card, because federal law bars manufacturer copay help for government plans. Eligible Medicare Part D members have a separate route instead: the Medicare GLP-1 Bridge, $50 a month for weight loss only, from July 1, 2026 through December 31, 2027. (NovoCare and CMS, December 2, 2026.)
 
-**The $25 card is closed to you by federal law (the anti-kickback rule),
-not by Novo's preference — and a Medicare Advantage plan run by a private
-insurer is still federal funding, still excluded. Dual commercial +
-government coverage counts as government. Do not conceal your government
-coverage to use the card: the card is not for you, and the pharmacy's system
-will flag it.**
+**The $25 copay price is closed to you by federal law (the anti-kickback rule), not by Novo's preference — and a Medicare Advantage plan run by a private insurer is still federal funding, still excluded. Dual commercial + government coverage counts as government. You can still use the same programme to self-pay outside your plan (the prices below), but do not conceal your government coverage to get the $25 copay price: the pharmacy's system will flag it.**
 
 **On Medicare, Medicaid, VA, DOD or TRICARE? The $25 card is closed to you
 by law — check what you pay outside your plan instead: the same self-pay
@@ -399,15 +397,7 @@ decide eligibility, not this page. **Honest gap: no first-hand user report of
 a $50 Bridge fill was found in our research — do not take our word that the
 Bridge works smoothly; ask your prescriber and pharmacy what they have seen.**
 
-**Medicaid: 10 state programmes, dated.** As of October/November 2026, 10
-state Medicaid programmes covered GLP-1s for weight loss: Delaware, Kansas,
-Michigan, Minnesota, Mississippi, Missouri, North Carolina, Tennessee,
-Virginia and Wisconsin (Michigan and Virginia for severe obesity only). Seven
-ended coverage during 2026: California, New Hampshire, Pennsylvania and South
-Carolina (January 1), Utah, Massachusetts and Rhode Island (mid-year). Every
-covering state requires prior authorisation. Never read "Medicaid doesn't
-cover Wegovy" without "for weight loss" and the state name — a "no" state
-may still cover Wegovy for heart or MASH use.
+**Medicaid: eight states cover Wegovy, dated November 6, 2026.** As of November 6, 2026, eight state Medicaid programmes covered Wegovy for weight loss: Delaware, Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee and Virginia (Michigan and Virginia for severe obesity only). Missouri and Wisconsin cover Zepbound for weight loss but not Wegovy. Seven programmes ended weight-loss coverage during 2026: California, New Hampshire, Pennsylvania and South Carolina on January 1, and Utah, Massachusetts and Rhode Island mid-year — so any list without a date is a stale list. Each of the eight programmes requires prior authorisation before it pays. Check your own state's drug list before you act on this paragraph: Delaware is the weakest link in it, with one tracker reporting that its documents conflict. Never read "Medicaid doesn't cover Wegovy" without "for weight loss" and the state name — a "no" state may still cover Wegovy for heart or MASH use.
 
 **VA / TRICARE, in brief.** VA covers Wegovy only as a non-formulary drug
 under its Criteria for Use. TRICARE covers with prior authorisation and step
@@ -488,9 +478,7 @@ the card was scanned and the BIN, PCN, group and member ID all match.
 Before I pay, can you confirm the form, dose, quantity, and the BIN, PCN,
 group and member ID all match — and tell me the final price?"
 
-**Pharmacist cheat sheet (screenshot this):** BIN 019158 · PCN CNRX ·
-Group EC or AC · 11-digit Member ID on your card · NovoCare offer line
-1-888-793-1218 · Pharmacy Help Desk 1-844-373-0987.
+**Pharmacist cheat sheet (screenshot this):** BIN 019158 · PCN CNRX · Group number (starts EC or AC) · 11-digit Member ID — all four as printed on your card · NovoCare offer line 1-888-793-1218 · Pharmacy Help Desk 1-844-373-0987.
 
 **Check before you pay — every fill:**
 - Confirm the form (pen vs pill), the exact strength, and the quantity (1 box
@@ -498,8 +486,7 @@ Group EC or AC · 11-digit Member ID on your card · NovoCare offer line
 - Confirm the final price BEFORE paying — never after. **If the quote is
   $1,300 or more, the offer has not been applied — ask for the Novo self-pay
   price: $349 for the pen, $149 for the 1.5 mg pill.**
-- Pull a fresh coupon before each refill (a coupon used last month may not
-  run this month).
+- For a GoodRx fill, pull a fresh coupon before each refill (a coupon used last month may not run this month). The Savings Offer card itself stays on file once you enrol — no monthly re-pull.
 - Call ahead for stock by exact dose.
 
 **Why it fails — and what to ask.** Staff unfamiliar with the card; insurance
@@ -658,14 +645,7 @@ not. Check your plan's accumulator/maximizer rules before you use the card
 on an insured fill, too. See §2 and §6.
 
 **13. I missed December 31, 2026 — what now?**
-The $199 pen intro is gone: from January 1, 2027 the standard pen is $349
-a month ($399 for Wegovy HD) and the pill is $149–$299 a month by dose, and
-you cannot claim the $199 price for a fill after the deadline. The $25
-card has no end date published, so a covered commercial insurance fill
-still uses the $25 lane, with the card paying at most $100 a month. Do not
-budget on $199 after December 31 — re-check NovoCare on January 1, 2027,
-because 2027 self-pay terms had not been published when this page was
-checked on December 2, 2026. See §8.
+The $199 pen intro is gone: you cannot claim the $199 price for a fill after December 31, 2026. The published self-pay prices have no end date, so the standard pen stays $349 a month ($399 for Wegovy HD) and the pill $149–$299 a month by dose unless Novo changes them — but 2027 self-pay terms have not been published, so re-check NovoCare on January 1, 2027 before you budget on any January price. The $25 card has no end date published, so a covered commercial insurance fill still uses the $25 lane, with the card paying at most $100 a month. See §8.
 
 **14. Wegovy pill vs pen — which is cheaper?**
 On drug price alone, the pill: the first 3 months work out at $149 + $199
@@ -678,7 +658,7 @@ so compare your all-in monthly total, not the headline drug price. See §6.
 
 ---
 
-## Closing
+## What To Do Next
 
 Check your lane first — it takes a minute and it decides every price on this
 page. If you are starting the pen, the $199 intro is worth $300 and it ends
