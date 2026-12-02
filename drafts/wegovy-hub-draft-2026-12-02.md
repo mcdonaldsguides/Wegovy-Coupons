@@ -672,16 +672,16 @@ January 1, 2027.
 
 ## Sources (exact pages read — the WordPress build links these)
 
-- NovoCare — Wegovy Savings Offer:
-  https://www.novocare.com/patient/medicines/wegovy/savings-offer.html
+- [NovoCare — Wegovy Savings Offer](https://www.novocare.com/patient/medicines/wegovy/savings-offer.html)
   (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to
   83757, "Pricing to be updated after December 31, 2026")
+- [NovoCare — MASH programme terms](https://novocare.com/eligibility/mash-program-terms.html) — free 28-day 0.25 mg supply, one per patient lifetime; search snippet only, not re-checked by direct open.
 - NovoCare — Wegovy Savings Offer Terms (WegovyTerms.com) and Price Guide
   US26NC00237 (Nov 2026)
-- NovoCare — NovoCare Pharmacy home delivery (same self-pay prices, free
+- [NovoCare — NovoCare Pharmacy home delivery](https://www.novocare.com/delivery/wegovy.html) (same self-pay prices, free
   delivery; does not fill Bridge prescriptions)
-- CMS — Medicare GLP-1 Bridge (press release Jul 1, 2026; $50/month,
-  Jul 1, 2026 – Dec 31, 2027) and Medicare.gov/glp1bridge
+- [CMS — Medicare GLP-1 Bridge press release, Jul 1, 2026](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications) ($50/month,
+  Jul 1, 2026 – Dec 31, 2027) and [Medicare.gov/glp1bridge](https://www.medicare.gov/glp1bridge)
 - CMS — Medicare Drug Price Negotiation, Negotiated Prices for IPAY 2027
   ($274 per 30-day supply; Wegovy 2.4 mg 4-pen package $385.63)
 - CMS — CY 2027 Rate Announcement, Attachment V (2026 deductible $615 /
@@ -689,16 +689,14 @@ January 1, 2027.
 - Novo Nordisk — press release Feb 24, 2026 (list price $675 from
   Jan 1, 2027; "does not have an impact on direct-to-patient, self-pay
   prices")
-- GoodRx — Wegovy cost article:
-  https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage
+- [GoodRx — Wegovy cost article](https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage)
   (crawled Oct 23, 2026; prices match NovoCare; no deadline date in text)
 - GoodRx — Wegovy Offer Terms and Conditions, Jan 2026 v3 (PDF) —
   government-beneficiary exclusion quoted verbatim in §5/§7 context
-- TrumpRx.gov — Wegovy pen (trumprx.gov/p/wegovy) and pill
-  (trumprx.gov/p/wegovy-pill) — same Novo self-pay prices
+- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — same Novo self-pay prices
 - NovoReimburse.com — mail-in reimbursement form (packet, PO Box 2355,
   Morristown, NJ 07962, 180 days, 6–8 weeks)
-- FDA BeSafeRx (fda.gov/BeSafeRx) and NABP safe.pharmacy — online-pharmacy
+- [FDA BeSafeRx](https://www.fda.gov/BeSafeRx) and [NABP safe.pharmacy](https://safe.pharmacy) — online-pharmacy
   licence checks (§10)
 - Military.com, Nov 30, 2026 — TRICARE For Life / Part D Dec 7, 2026
   deadline (secondary reporting citing TRICARE's Part D page)
