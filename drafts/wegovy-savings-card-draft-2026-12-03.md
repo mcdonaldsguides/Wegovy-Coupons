@@ -97,11 +97,12 @@ page links to it instead of rebuilding it.
 
 **By the wgvcoupons.us team · Price-checked December 3, 2026 against NovoCare and WegovyTerms.com.**
 Prices, caps, phone numbers and billing codes were verified by the wgvcoupons.us team against NovoCare terms on December 3, 2026. The team researches prescription-drug prices and insurance eligibility. We do not prescribe, dispense or sell medicine, and we are not your prescriber or pharmacist. This site is an independent informational website — not medical advice. For personal medical questions, talk to your doctor, prescriber or pharmacist.
-and [is/are] not your prescriber or pharmacist. Prices on this page come from
+
+Prices on this page come from
 the official pages listed under Sources; where sources disagree, this page
 shows both sides instead of picking one.
 
-> With commercial insurance that covers Wegovy, Novo Nordisk's Wegovy Savings Offer can lower your copay to as little as $25 a month, because the card pays at most $100 a month — $200 for a two-month fill, $300 for a three-month fill. You pay $25 only if your plan's remaining charge is $125 or less; a $150 charge leaves you paying $50. Enrol before your first fill: text SAVE to 83757 or use the NovoCare form. Fills before enrolment cannot be reimbursed. Prices checked December 3, 2026 against NovoCare.
+> With commercial insurance that covers Wegovy, Novo Nordisk's Wegovy Savings Offer can lower your copay to as little as $25 a month, because the card pays at most $100 a month — $200 for a two-month fill, $300 for a three-month fill. Work it from your plan's leftover charge: at $125 or less you land on $25, and at $150 the $100 cap leaves $50 with you. Enrol before your first fill: text SAVE to 83757 or use the NovoCare form. Pay first, enrol later, and that fill's money is unrecoverable — no claim brings it back. Prices checked December 3, 2026 against NovoCare.
 
 There is one official Wegovy saving offer, and it is a card, not a code —
 Novo Nordisk publishes no promo code, and there is nothing to type in
@@ -121,21 +122,13 @@ information only. If anything on this page conflicts with what your prescriber
 or pharmacist tells you, follow them, not us. Prices checked December 3, 2026
 against NovoCare and WegovyTerms.com. We re-check on January 1, 2027.*
 
-## How Do We Check Wegovy Prices? Our Method
+## How We Check the Savings Card's Prices
 
-Every price and rule on this page was read on the official page that
-publishes it — NovoCare's Savings Offer page and WegovyTerms.com first,
-NovoReimburse.com for the mail-in route, CMS for the government routes, and
-the FDA for safety and scam warnings. We do not quote prices from
-coupon-code sites, telehealth sellers, or social media. **Prices checked
-December 3, 2026.** We re-check NovoCare before we change any price or date,
-and we re-check on **January 1, 2027**, when the $199 pen intro ends. If a
-price has changed, the checked date and the price change together — we never
-move the date without re-opening the source. **What we cannot promise:** the
+Every price, rule and phone number on this page was read on the official page that publishes it — the NovoCare Savings Offer page and WegovyTerms.com for the card itself, NovoReimburse.com for the mail-in packet, CMS for the government routes, and the FDA for safety and scam warnings. Coupon-code sites, telehealth sellers and social media are never a price source here. **Prices checked
+December 3, 2026.** No price or date on this page moves without a fresh NovoCare read — and the next one is January 1, 2027, the day the $199 pen intro ends. When a price changes, its checked date changes with it — a date is never moved without re-opening the source page. **What we cannot promise:** the
 price your pharmacy quotes can differ if insurance is billed in a different
 order, if the card was not scanned, or if your plan runs an accumulator or
-maximizer programme. Before you pay, ask the pharmacy to confirm the final
-price and that the card was actually applied. **One honest limit, stated
+maximizer programme. Before money changes hands, get the pharmacy to state the final amount out loud and confirm the card ran on the claim. **One honest limit, stated
 up front:** two things on this page could not be confirmed on an official
 page we could read — the BIN/PCN numbers (they are printed on the card
 itself, not on the public terms page) and the exact fields on the online
@@ -194,8 +187,7 @@ existing enrollees — 83757 is the current number for new enrolment.
 "codes" for Wegovy — one advertises "15% off" and lists 18 codes, another
 pushes PANDA10 with a "$500 a month" saving that contradicts the $100-a-month
 cap in Novo's own terms. None of them redeems anywhere legitimate, because
-there is no code to redeem. Telehealth "codes" you may see are for
-compounded semaglutide sellers, not for Wegovy. A code that promises a
+there is no code to redeem. The codes that do exist online belong to sellers of compounded semaglutide — a different product from brand-name Wegovy, and none of them touches this card. A code that promises a
 discount on a drug with no e-commerce checkout is the tell — and a site
 that charges you for a code is selling you nothing at all, because the real
 card is free.
@@ -277,10 +269,7 @@ your digital savings offer and optional refill reminders (message and data
 rates may apply; text HELP for help, STOP to quit; SMS enrolment requires
 US residency and age 18+). Or fill out the online form on the NovoCare
 savings page — "Text SAVE to 83757 or fill out the form below to get your
-offer." *[Form fields: the online form is JavaScript-rendered and did not
-surface in a text fetch — third-party walkthroughs (Nov 2026) say it asks
-for email, date of birth, US-resident confirmation, a government-insurance
-question, name and ZIP. Confirm the field list in a live browser before
+offer." *[Form fields, reported not confirmed: the online form is not readable in full from outside NovoCare's page — third-party walkthroughs (Nov 2026) say it asks for email, date of birth, US-resident confirmation, a government-insurance question, name and ZIP. Treat that list as reported until you see the form yourself. Confirm the field list in a live browser before
 treating it as fact — see [VERIFY BEFORE PUBLISH] item 3.]*
 
 **Step 3 — Agree to the terms.** Novo requires limited information to
@@ -370,11 +359,10 @@ against that.
 > With commercial insurance covering Wegovy, the Wegovy Savings Offer pays as little as $25 monthly, subject to a maximum saving of $100 monthly, $200 for two months, or $300 for three months, with no end date announced. You pay $25 only if your plan charge is $125 or less; $150 leaves you paying $50, and $300 leaves you paying $200.
 
 **$25 is the floor, not the price — work out your number before you enrol,
-not after.** The card pays at most $100 a month, so $25 is reachable only
-if your plan's remaining charge is $125 or less. Readers on Reddit commonly
+not after.** The card's ceiling is $100 a month, which puts $25 within reach only when your plan leaves $125 or less on the table. Readers on Reddit commonly
 report paying **$49–$50** — a $150 copay minus the $100 cap — and the
-exact-$25 case is the exception, not the rule. **Expect $50, hope for $25.**
-That is the honest way to budget on this card. (One reader's story, via a
+exact-$25 case is the exception, not the rule. **Plan for $50; $25 is the lucky outcome, not the promise.**
+That is the number to put in your budget, not the headline. (One reader's story, via a
 roundup, not a verified receipt: their price went from $32 to $157 in
 January 2026, when the cap was cut from $225 to $100 — the cap change is
 the reason, not a pharmacy error.)
@@ -389,8 +377,7 @@ the reason, not a pharmacy error.)
 | $400 | $100 | $300 |
 
 **The deductible-season row — the one that surprises people in January.**
-If you are still in your deductible, your plan may leave you owing far more
-than a copay — and the $100 cap covers only $100 of it. A $1,200 plan
+Inside your deductible, the plan can leave you owing far more than any copay — and the card still only takes $100 off that bill. A $1,200 plan
 charge in January leaves you paying **$1,100** after the card. That is not
 the card failing; that is the deductible. Ask your plan what you will owe
 under the deductible before you count on the headline price — and if your
@@ -408,8 +395,7 @@ processing failure.
 **Prices other sites still show — and why they are wrong now.** Older pages
 still quote the pre-2026 terms, and one top-ranking page was last updated
 363 days ago. Novo Nordisk replaced those terms in early 2025; the cap was
-cut in January 2026. If you arrived here from a page quoting any of these,
-that page is out of date — not this one.
+cut in January 2026. If another page told you one of those numbers, that page is stale — this one is checked against the current terms.
 
 | What older pages say | What NovoCare terms say now (checked Dec 3, 2026) |
 |---|---|
@@ -473,16 +459,13 @@ that is the first thing to ask about.)
       what you paid. Card paid $0 with a plan charge under $125 means
       something went wrong — re-run it or call 1-888-793-1218 the same day
 
-**If the quote is $1,300 or more, the offer has not been applied.** Ask for
-the Novo self-pay price: $349 for the pen, $149 for the 1.5 mg pill — and
-if the card still will not run, do not pay the full price yet: §8 is the
-rescue.
+If the quote is $1,300 or more, the offer has not been applied. Ask for the Novo self-pay price: $199 for a first pen fill (new patients, through December 31, 2026), otherwise $349 for the pen and $149 for the 1.5 mg pill — and if the card still will not run, do not pay the full price yet: §8 is the rescue.
 
 ---
 
 ## §8 — Why Is My Wegovy Savings Card Not Working?
 
-> If your Wegovy Savings Offer fails, do not pay the full price yet: ask the pharmacist to re-run the claim with BIN 019158 and PCN CNRX as a secondary claim, confirm the card is activated, and check whether prior authorisation is still pending. If it still fails, call 1-888-793-1218 at the counter, or transfer the prescription to a participating pharmacy.
+> If your Wegovy Savings Offer fails, do not pay the full price yet: ask the pharmacist to re-run the claim with BIN 019158 and PCN CNRX (as printed on your card) as a secondary claim, confirm the card is activated, and check whether prior authorisation is still pending. If it still fails, call 1-888-793-1218 at the counter, or transfer the prescription to a participating pharmacy.
 
 **First, work out which failure you have — because "it didn't work" has
 six different causes, and each has a different fix.** The most common
@@ -497,7 +480,7 @@ behind "[On your card]" placeholders. This page prints both halves.
 |---|---|---|
 | Price jumped vs last year ($32 → $157) | The cap was cut $225 → $100 in Jan 2026; the card worked | Re-check your number against the §6 table — this is the cap, not a rejection |
 | "We don't take manufacturer coupons" | Staff unfamiliar with the offer, or the pharmacy doesn't process them | Say "savings offer, secondary payer" (not "coupon"); ask them to call the Pharmacy Help Desk **1-844-373-0987** from the counter; if they still won't run it, transfer to a pharmacy that will |
-| Quoted $249, then $349 after scanning | Card run as primary, or run inconsistently | Ask them to re-run with insurance FIRST, then the card as secondary, with the correct Other Coverage Code — **08** (plan covers) or **03** (plan doesn't cover) |
+| Quoted $249, then $349 after scanning | $249 is the NovoCare subscription price, not a card price — the counter is mixing the subscription price with the standard $349, or the card was run inconsistently | Ask them to re-run with insurance FIRST, then the card as secondary, with the correct Other Coverage Code — **08** (plan covers) or **03** (plan doesn't cover) |
 | Quoted $1,300–$1,400 | Card not applied at all, or no coverage / PA pending | Confirm the card was scanned (BIN/PCN/Group/Member ID); ask "did the claim go to my plan first, and what did the plan pay?"; if PA is pending, the card has nothing to reduce yet |
 | Card "not recognised" / rejected | Wrong numbers typed, cropped card, or not activated | Check the Group (EC/AC) and 11-digit Member ID are complete; re-check the numbers on your card, not from memory; call **1-888-793-1218** at the counter |
 | Price right, deductible hasn't moved | Accumulator / maximizer programme on your plan | Ask your plan or HR: "Does my plan run an accumulator or copay-maximizer programme, and does the Wegovy Savings Offer count toward my deductible?" — if yes, the terms say you must stop using the offer (§12) |
@@ -506,8 +489,7 @@ behind "[On your card]" placeholders. This page prints both halves.
 "I have the Wegovy savings offer and commercial insurance. Did the claim go
 to my plan first, and what did the plan pay? Is my plan flagged for an
 accumulator, maximizer or alternate funding program? Is anything on file
-showing Medicare, Medicaid or TRICARE coverage for me? Please re-run it
-with BIN 019158 and PCN CNRX as the secondary claim, and call the NovoCare
+showing Medicare, Medicaid or TRICARE coverage for me? Please re-run it with BIN 019158 and PCN CNRX — as printed on my card — as the secondary claim, and call the NovoCare
 Pharmacy Help Desk at 1-844-373-0987 if it still doesn't process." Write
 down the date, the person you spoke with, and any rejection code the
 pharmacy reads out — you will need it if you file by mail (§11).
@@ -557,8 +539,7 @@ Wegovy HD. Pill: $149 a month for 1.5 mg, $199 for 4 mg, $299 for 9 mg or
 the pill is one bottle of 30 tablets.
 
 **"New patient" means something different on each channel — do not merge
-them.** At a retail pharmacy: no Wegovy savings offer redeemed in the past
-365 days. Via NovoCare home delivery: never filled a Wegovy injection
+them.** At a retail counter, 'new patient' means you have not redeemed a Wegovy savings offer in the last 365 days. Via NovoCare home delivery: never filled a Wegovy injection
 through NovoCare — and the prescription must be written and received by
 NovoCare by December 31, 2026, and shipped by January 31, 2027. A reader
 who used the offer once at another pharmacy can lose the intro without
@@ -567,14 +548,7 @@ same self-pay prices with free delivery and no card is needed there — but
 allow mail lead time, and NovoCare home delivery does not fill Bridge
 prescriptions.)
 
-**What self-pay does NOT do.** Self-pay money does not count toward your
-deductible or out-of-pocket maximum, and it cannot be submitted for
-reimbursement — you agree to that when you use the offer, including not
-seeking reimbursement from HSA/FSA or any insurer, and (if
-government-insured) telling your insurer the medicine was bought outside
-the plan and no claim is being submitted. That is why the $349 pen price
-and the $25 lane are not comparable month to month: $25 with covered
-insurance counts through your plan; $349 cash does not.
+**What self-pay does NOT do.** Self-pay money does not count toward your deductible or out-of-pocket maximum, and it cannot be submitted for reimbursement — you agree to that when you use the offer, including not seeking payment from any insurer or from a health care reimbursement account (the terms' own words), and (if government-insured) telling your insurer the medicine was bought outside the plan and no claim is being submitted. So a month at $349 and a month at $25 are different kinds of month: the $25 one runs through your plan and counts toward it, the $349 one is cash outside it.
 
 [what a year of self-pay months adds up to, pen against pill](/wegovy-coupon-without-insurance/)
 
@@ -585,10 +559,7 @@ insurance counts through your plan; $349 cash does not.
 **No — one per fill, never both.** A GoodRx coupon cannot be combined with
 insurance or with the $25 Savings Offer on the same fill: using GoodRx
 replaces insurance for that fill, and the Savings Offer cannot be combined
-with any other coupon. It also does not count toward your deductible. If the
-pharmacy mentions prior authorisation, step therapy, or a coverage check, it
-is billing insurance — that is not a GoodRx fill, and the GoodRx price will
-not apply. The one exception in Novo's terms is the manufacturer-sponsored
+with any other coupon. And a GoodRx fill builds nothing toward your deductible either. Hear 'prior authorisation', 'step therapy' or 'coverage check' and the pharmacy is running insurance — then it is not a GoodRx fill at all, and the GoodRx number is off the table. The one exception in Novo's terms is the manufacturer-sponsored
 automatic eVoucher (§8) — a different thing from a GoodRx coupon.
 
 **The choice, in one paragraph.** GoodRx distributes Novo's own self-pay
@@ -683,12 +654,7 @@ first fill, not after your third:
 - Ask your plan or HR — not the pharmacist, who cannot see your plan's
   accumulator rules.
 
-**On a cash / self-pay fill, the answer is always no.** Self-pay money does
-not count toward your deductible or out-of-pocket maximum, and it cannot be
-submitted for reimbursement — including through HSA/FSA. Paying with
-HSA/FSA pre-tax dollars is still possible (the price is unchanged; the
-after-tax cost falls), but your administrator may ask for a letter of
-medical necessity, so check before you file.
+**On a cash / self-pay fill, the answer is always no.** Self-pay money does not count toward your deductible or out-of-pocket maximum, and it cannot be submitted for reimbursement — including through HSA/FSA. Paying the pharmacy directly with HSA/FSA pre-tax dollars is a different mechanism from submitting a reimbursement claim — the first is governed by IRS Publication 502, the second is what Novo's terms bar — so the price is unchanged and the after-tax cost falls, but your administrator may ask for a letter of medical necessity, so check before you file.
 
 **The January decision rule.** In January, before your deductible is met, a
 covered fill can cost $800–$1,200 minus only $100 from the card — and if
@@ -721,12 +687,7 @@ before this page states it; see [VERIFY BEFORE PUBLISH] item 5.]*
 
 **What DOES end: the $199 self-pay intro, December 31, 2026.** The $199
 pen price (first two fills, 0.25/0.5 mg, new patients) must be redeemed and
-filled by December 31, 2026; the third fill costs $349 a month. The $25
-lane, the $349 / $399 / $149–$299 self-pay prices, and the $50 Medicare
-Bridge (through December 31, 2027) have no end date published. Novo
-Nordisk announced on February 24, 2026 that Wegovy's list price falls to
-$675 a month from January 1, 2027 — and that the list cut does **not**
-change self-pay prices. 2027 savings-offer terms have not been published;
+filled by December 31, 2026; the third fill costs $349 a month. The $25 lane and the $349 / $399 / $149–$299 self-pay prices have no end date published. The $50 Medicare Bridge does have one: it runs through December 31, 2027. On February 24, 2026 Novo Nordisk said the list price drops to $675 a month on January 1, 2027 — and said in the same breath that self-pay prices do not move with it. 2027 savings-offer terms have not been published;
 NovoCare says only "Pricing to be updated after December 31, 2026."
 
 [what changes on January 1, 2027 for every lane, not just this card](/wegovy-coupons/)
@@ -778,8 +739,7 @@ gates — do not re-decide them here).
 ## §15 — Wegovy Savings Card FAQ
 
 **1. Is there a Wegovy discount code?**
-No. Novo Nordisk publishes no promo code, discount code or printable coupon
-code for Wegovy. The offer is a savings card — enrol by texting SAVE to
+No. There is no promo code, no discount code and no printable coupon code for Wegovy in Novo Nordisk's publishing — none at all. The offer is a savings card — enrol by texting SAVE to
 83757 or on the NovoCare form — and the pharmacy processes it by BIN, PCN,
 group and member ID. Any site selling you a code is selling you nothing.
 See §2.
@@ -799,11 +759,7 @@ for the first two fills of the 0.25 mg or 0.5 mg pen for new patients
 the pill by dose. Self-pay does not count toward your deductible. See §9.
 
 **4. Can I use the $25 card on Medicare or Medicaid?**
-No. Medicare, Medicaid, VA, DOD and TRICARE enrollees cannot use the $25
-card, because federal law bars manufacturer copay help for government
-plans. Eligible Medicare Part D members have a separate route instead: the
-Medicare GLP-1 Bridge, $50 a month for weight loss only, through
-December 31, 2027.
+No. No. Medicare, Medicaid, VA, DOD and TRICARE enrollees do not get the $25 copay price — the anti-kickback rule makes manufacturer copay help illegal on government plans. Medicare Part D members who qualify get a different route instead: the GLP-1 Bridge, $50 a month, weight loss only, until the end of 2027.
 
 [the $50 Medicare Bridge, and the gates your prescriber has to clear](/wegovy-coupons/)
 
@@ -811,8 +767,7 @@ December 31, 2027.
 The six usual causes: the $100 cap was reached (the card worked — see
 §6); staff unfamiliar with the offer; the card run as primary instead of
 secondary; the card not applied at all (a $1,300+ quote); wrong or cropped
-card numbers; or an accumulator/maximizer programme on your plan. Ask the
-pharmacist to re-run it with BIN 019158 and PCN CNRX as a secondary claim,
+card numbers; or an accumulator/maximizer programme on your plan. Ask the pharmacist to re-run it with BIN 019158 and PCN CNRX (as printed on your card) as a secondary claim,
 and to call the NovoCare Pharmacy Help Desk at 1-844-373-0987 from the
 counter. See §8.
 
@@ -852,7 +807,7 @@ See §4.
 
 ---
 
-## Closing
+## Enrol Before Your First Fill
 
 Enrol before your first fill — that one sentence is worth more than every
 price on this page, because a fill you pay for before enrolling is gone
@@ -868,8 +823,7 @@ re-check on January 1, 2027.
 
 ## Sources (exact pages read — the WordPress build links these)
 
-- NovoCare — Wegovy Savings Offer:
-  https://www.novocare.com/patient/medicines/wegovy/savings-offer.html
+- [NovoCare — Wegovy Savings Offer](https://www.novocare.com/patient/medicines/wegovy/savings-offer.html)
   (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to
   83757, "Pricing to be updated after December 31, 2026"; enrolment is
   digital-only, no physical card mentioned)
@@ -879,19 +833,16 @@ re-check on January 1, 2027.
   ConnectiveRx, pharmacist codes 08/03/00/01, Help Desk 1-844-373-0987,
   offer line 1-888-793-1218, "fills before enrolment cannot be
   reimbursed")
-- NovoCare — SMS Terms page:
-  https://www.novocare.com/eligibility/wegovy-text-savings.html
+- [NovoCare — SMS Terms page](https://www.novocare.com/eligibility/wegovy-text-savings.html)
   (last updated Aug 19, 2025; 83757 current, 81627 legacy stream)
 - NovoReimburse.com — mail-in reimbursement form (packet, PO Box 2355,
   Morristown, NJ 07962, 180 days, 6–8 weeks, original receipt required)
-- NovoCare — Check Coverage page:
-  https://www.novocare.com/patient/medicines/wegovy/check-coverage.html
+- [NovoCare — Check Coverage page](https://www.novocare.com/patient/medicines/wegovy/check-coverage.html)
   (coverage questions 1-888-809-3942; Medicare Bridge $50)
 - NovoCare — Wegovy Price Guide US26NC00237 (Nov 2026) (self-pay prices)
-- NovoCare Delivery Terms — https://www.novocaredeliveryterms.com/
+- [NovoCare Delivery Terms](https://www.novocaredeliveryterms.com/)
   (home-delivery "new patient" definition, ship-by Jan 31, 2027)
-- Express Scripts FAQ — manufacturer coupons at Express Scripts Pharmacy:
-  https://www.express-scripts.com/frequently-asked-questions/can-i-use-coupon-or-discount-card-express-scripts-pharmacy
+- [Express Scripts FAQ — manufacturer coupons at Express Scripts Pharmacy](https://www.express-scripts.com/frequently-asked-questions/can-i-use-coupon-or-discount-card-express-scripts-pharmacy)
   ("does not have a way to accept manufacturer coupons")
 - Novo Nordisk — press release Feb 24, 2026 (list price $675 from
   Jan 1, 2027; "does not have an impact on direct-to-patient, self-pay
