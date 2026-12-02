@@ -12,7 +12,7 @@ The site will go live on the custom domain **wgvcoupons.us**
 
 | Page | File | Keyword volume |
 |---|---|---|
-| Hub — Wegovy Coupons | `index.html` (also served at `/wegovy-coupons/`) | 118,300 |
+| Hub — Wegovy Coupons | `index.html` (the domain root, wgvcoupons.us) | 118,300 |
 | Savings Card | `wegovy-savings-card/index.html` | 47,400 |
 | GoodRx | `goodrx-coupon-for-wegovy/index.html` | 10,800 |
 | Without Insurance | `wegovy-coupon-without-insurance/index.html` | 5,400 |
