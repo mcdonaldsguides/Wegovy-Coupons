@@ -299,8 +299,14 @@ using this discount, not through my insurance."
 **Same price, three doors.** NovoCare home delivery, GoodRx at a local
 pharmacy, and TrumpRx.gov all publish the same Novo self-pay prices
 ($199 intro, then $349 / $399 / $149–$299). TrumpRx.gov is a federal price
-directory, not a discount — self-pay only, and government-programme patients
-must not seek reimbursement or count the cost toward a deductible. Pick the
+directory, not a discount — self-pay only, and government beneficiaries are
+excluded from it outright. That is the hard difference from GoodRx: GoodRx's
+self-pay offer allows government-plan patients to pay cash outside the plan
+(no reimbursement, no deductible credit — current September 2026 terms, read
+live December 3, 2026). On TrumpRx the pen is $199 for the first two fills
+of 0.25/0.5 mg (0–1 prior fills), then $349, $399 for HD, offer valid
+November 17, 2025 – December 31, 2026; the pill is $149/$199/$299/$299
+with no end date stated. Pick the
 door by logistics — pickup today, free home delivery, or a printable card —
 not by price, because the price is the same.
 
@@ -693,7 +699,7 @@ January 1, 2027.
   (crawled Oct 23, 2026; prices match NovoCare; no deadline date in text)
 - GoodRx — Wegovy Offer Terms and Conditions, Jan 2026 v3 (PDF) —
   government-beneficiary exclusion quoted verbatim in §5/§7 context
-- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — same Novo self-pay prices
+- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — same Novo self-pay prices; live read Dec 3, 2026: pen $199 first two fills then $349, HD $399, valid Nov 17, 2025–Dec 31, 2026; pill $149/$199/$299/$299, no end date; government beneficiaries excluded
 - NovoReimburse.com — mail-in reimbursement form (packet, PO Box 2355,
   Morristown, NJ 07962, 180 days, 6–8 weeks)
 - [FDA BeSafeRx](https://www.fda.gov/BeSafeRx) and [NABP safe.pharmacy](https://safe.pharmacy) — online-pharmacy
