@@ -7,7 +7,8 @@ Originality gate: run BEFORE drafting — see Verification Log at the end. Zero 
 
 ## [VERIFY BEFORE PUBLISH] — blocking items (do not publish until each is cleared)
 
-1. **Author + medical reviewer names.** The byline below carries `[FULL NAME]` placeholders. Fill with real, verifiable people only — never invent a clinician or a stock-photo author. If no reviewer is named yet, keep the honest interim line ("The medical statements on this page have not yet been reviewed by a licensed clinician") and do not claim review. Trust pages must exist before publish: `/about/`, `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+1. **Author byline — RESOLVED Dec 3, 2026 (owner decision).** The byline is "By the wgvcoupons.us team" — no invented person, no stock-photo author. No clinician review is claimed anywhere on the site, and there is no "not yet reviewed" line: the site is an independent informational website, and personal medical questions go to the reader's doctor, prescriber or pharmacist (see /medical-review-policy/). Trust pages exist: `/about/`, `/how-we-check-prices/`, `/medical-review-policy/`, `/corrections/`, `/disclaimer/`.
+
 2. **GoodRx live drug page — still never rendered.** `goodrx.com/wegovy` returned only a 5-line JS skeleton on Dec 2, 2026 (third consecutive failure: Nov 19, Dec 2, Dec 2), and `?zip=10001` returned HTTP 403 (recorded once, not retried; ZIP 84101 not attempted). This page claims NO live drug-page read. All GoodRx prices here rest on GoodRx's own cost article, the September 2026 coupon terms as read by AM Rx on Nov 19, 2026, NovoCare, and the freshest secondary live reads (Ozari Dec 1, 2026; CompareTheShot Nov 30, 2026) — each cited as such. Owner live-browser check with a ZIP entered is required before publish: read the 4 mg pill row, the $199 pen deadline as displayed, and the Care fee on the live page.
 3. **Government rule — CONTESTED, do not pick a side.** GoodRx's public January 2026 terms (PDF v3, direct open Dec 2, 2026) say government beneficiaries are not eligible for the Novo offer "even if they elect to go outside of insurance and self-pay." The September 2026 terms, as read by AM Rx on Nov 19, 2026 (no public PDF found), allow government-plan patients to use the coupon as a cash purchase outside the plan. §9 prints both, dated, and flags the live check. Capsule 9 was rewritten from file 12d for this reason — 12d printed the January wording as settled; Track 1 proved it is not.
 4. **GoodRx Gold fee vs Gold Wegovy price.** The fee IS verified from GoodRx's own support page (direct open Dec 2, 2026): Individual $9.99/month or $89.99/year; Family $19.99/month or $179.99/year. No Gold-specific Wegovy price exists in any source read — the $349/$149 prices are fixed manufacturer prices, not discounts Gold can cut. Capsule 6 was rewritten from file 12d for this reason (12d said no fee was found; Track 1 found it). One track reports Gold is now called "GoodRx Companion" with conflicting fee figures ($9.99 vs $14.99/month) — do not quote a Companion fee until verified.
@@ -24,7 +25,7 @@ Originality gate: run BEFORE drafting — see Verification Log at the end. Zero 
 
 # GoodRx Coupon for Wegovy: How to Pay $199, Then $349 — and Not $1,300
 
-By [FULL NAME] · Savings researcher · Medical statements reviewed by [FULL NAME, PharmD] · Prices checked December 2, 2026 against NovoCare and GoodRx · Re-check: January 1, 2027
+By the wgvcoupons.us team · Prices checked December 2, 2026 against NovoCare and GoodRx · Re-check: January 1, 2027
 
 ## How We Check GoodRx Prices
 
