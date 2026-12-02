@@ -34,8 +34,10 @@ published pages).
 
 Sources in `wegovy-site-build/trust/`; built by the same `build.py` so a
 rebuild keeps them. No FAQ schema on trust pages (they have no FAQs).
-Author/reviewer names are still `[FULL NAME]` / `[PharmD]` placeholders —
-only the owner can supply real people.
+Author byline is the team, by owner decision (Dec 3, 2026): "By the
+wgvcoupons.us team" — never an invented person, never a stock-photo author.
+The site is an independent informational website; it claims no clinician
+review and carries no "not yet reviewed" line.
 
 ## Design
 
@@ -66,7 +68,7 @@ python3 -m http.server 8000
 ## Launch checklist (owner)
 
 1. Review the 4 pages and clear every draft's verify items.
-2. Fill in the [FULL NAME] author/reviewer placeholders with real people.
+2. Confirm the team byline and the medical-review wording (no clinician review is claimed).
 3. Enable GitHub Pages (Settings → Pages → Deploy from branch `main`, `/` root).
 4. Verify the custom domain `wgvcoupons.us` in Pages settings.
 5. Set DNS on the registrar: A records to GitHub Pages IPs (and remove
