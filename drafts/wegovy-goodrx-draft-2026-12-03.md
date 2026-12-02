@@ -29,7 +29,7 @@ By the wgvcoupons.us team · Prices checked December 2, 2026 against NovoCare an
 
 ## How We Check GoodRx Prices
 
-We read the page that publishes each price, and we say when we could not read it. NovoCare's Savings Offer page is the authority for every dollar figure on this page — GoodRx distributes Novo's prices, it does not set them, so when GoodRx and NovoCare disagree, NovoCare wins. GoodRx's own drug page (`goodrx.com/wegovy`) would not render for us on December 2, 2026 — it returns only a skeleton, no prices — so no figure here is claimed from a live GoodRx drug-page read; the GoodRx figures rest on GoodRx's cost article, its September 2026 coupon terms as read by AM Rx on November 19, 2026, and the freshest secondary live reads, each cited as such. We never quote coupon-aggregator sites, telehealth marketing, or social media as price sources. One month of the pen is one box of 4 pens (28 days); one month of the pill is one bottle of 30 tablets.
+We read the page that publishes each price, and we say when we could not read it. NovoCare's Savings Offer page is the authority for every dollar figure on this page — GoodRx distributes Novo's prices, it does not set them, so when GoodRx and NovoCare disagree, NovoCare wins. GoodRx's own drug page (`goodrx.com/wegovy`) would not render for us on December 2, 2026 — it returns only a skeleton, no prices — so no figure here is claimed from a live GoodRx drug-page read; the GoodRx figures rest on GoodRx's cost article, its September 2026 coupon terms as read by AM Rx on November 19, 2026, and the freshest secondary live reads, each cited as such. We never quote coupon-aggregator sites, telehealth marketing, or social media as price sources. A month of the pen is one box — four pens, 28 days — and a month of the pill is one bottle of 30 tablets; that is the quantity every price on this page is quoted for.
 
 ---
 
@@ -125,7 +125,7 @@ GoodRx's free coupon costs nothing. The two things it will offer you alongside i
 
 Gold (Individual $9.99 a month or $89.99 a year; Family $19.99 a month or $179.99 a year; up to 90% off other drugs, 38,000+ locations, discounted Care visits) is a discount membership for drugs whose prices are negotiated. Wegovy's prices are not negotiated — Novo sets them, GoodRx distributes them — so there is nothing for Gold to cut. Its only Wegovy-adjacent benefit is cheaper Care visits (about $19 against about $49). Do not buy Gold expecting a lower Wegovy price. One naming note: one track reports Gold is now called "GoodRx Companion," with conflicting fee figures ($9.99 vs $14.99 a month) — this page quotes the verified Gold fee above and no Companion fee until it is verified.
 
-> GoodRx Care is a prescribing subscription, not the coupon: you only need it if you need a prescriber; medicine is billed separately. Most guides list it at $39 a month in October 2026 reads, while one source reports $119 a month from February 1, 2026. Confirm the fee at signup before budgeting with it. (GoodRx, December 2, 2026.)
+> GoodRx Care is a prescribing subscription, not the coupon: you only need it if you need a prescriber; medicine is billed separately. Most guides list it at $39 a month in October 2026 reads, while GoodRx's own January 2026 release announced $119 a month from February 1, 2026. Confirm the fee at signup before budgeting with it. (GoodRx, December 2, 2026.)
 
 The fee's history, in order: $119 was the Care price before November 2025, cut by 67% to $39 at launch; GoodRx's own January 2026 launch release then announced $119 as the standard rate from February 1, 2026; every live read from April to November 2026 still finds $39 charged. The live figure is $39 a month, medicine separate — and this page still says confirm at signup, because $39 began as an introductory rate. What $39 buys is the prescriber, the prescription, messaging, dose adjustments and follow-up — not the drug. It is cash-pay, unavailable in Alabama and Louisiana, renews automatically, and must be cancelled at least one day before renewal; visits and prescriptions are non-refundable under its terms. All-in, if the fee is $39: $188 for the 1.5 mg pill, $238 for the starter pen, $238 for the 4 mg pill, $338 for the 9 mg pill, $388 for the standard pen, $438 for Wegovy HD — fee plus medicine together, never the fee alone.
 
@@ -139,7 +139,7 @@ Two other prescribing fees, for comparison only: Walgreens Weight Management pre
 
 That is the whole rule, and it is the decision you make before you choose a coupon, not after. Use the Savings Offer when your commercial insurance covers Wegovy — that is the $25 lane, the card processed after insurance, paying at most $100 a month. Use GoodRx as a cash fill when your plan does not cover Wegovy or you have no insurance. Never both on the same fill, and never bill insurance "to compare" on a GoodRx fill — the comparison happens before the fill, by asking the pharmacy for the insurance price, the savings-offer price, and the self-pay price, and then choosing one.
 
-GoodRx spending does not count toward your deductible or your out-of-pocket maximum, and it cannot be submitted for reimbursement. That is why the $349 pen price and the $25 lane are not comparable month to month: $25 with covered insurance moves through your plan; $349 cash does not move you toward anything. RX Index alone splits the HSA/FSA/HRA treatment of cash fills — that split is 139 days old, so check your own plan's rules rather than taking it from this page.
+GoodRx spending does not count toward your deductible or your out-of-pocket maximum, and it cannot be submitted for reimbursement. That is why the $349 pen price and the $25 lane are not comparable month to month: $25 with covered insurance moves through your plan; $349 cash does not move you toward anything. RX Index alone splits the HSA/FSA/HRA treatment of cash fills (July 16, 2026), so check your own plan's rules rather than taking it from this page.
 
 [how to enrol in the card before your first fill, and the mail-in form if the pharmacy cannot run it](/wegovy-savings-card/)
 
@@ -153,7 +153,7 @@ This section exists because four ranking pages answer the Medicare question four
 
 What is not contested: the Novo $25 Savings Offer is stricter than either GoodRx reading — Medicare, Medicaid, VA, DOD and TRICARE enrollees are excluded from it entirely. NovoCare's own FAQ says government-insured patients may use Novo's retail self-pay lane outside their insurance — a different lane with a different rule. And the Medicare GLP-1 Bridge ($50 a month, July 1, 2026 – December 31, 2027) accepts no coupons at all. Three lanes, three rules — never collapse them into one sentence.
 
-[Part D members' only priced route once the card is closed — what it costs over a year](/wegovy-coupons/)
+[the fallback when both GoodRx and the card are closed to you — the Bridge, and its monthly price](/)
 
 ---
 
@@ -167,12 +167,12 @@ Most "the coupon didn't work" cases are a mismatch, not a dead offer — and the
 2. **Is it a fresh coupon?** Pull a brand-new coupon before the refill. A coupon saved months ago is the commonest stale-code failure.
 3. **What was billed?** If the pharmacy mentions prior authorisation or step therapy, it is billing insurance. Ask them to run GoodRx instead, as cash.
 4. **Re-enter the four codes.** Ask the pharmacist to re-enter the exact BIN, PCN, group and member ID and reprocess. One wrong digit is a rejection.
-5. **Name the price you expect.** "This should be the Novo self-pay price — $349 for the pen, $149 for the 1.5 mg pill." If the quote is $1,300+, the Novo offer has not been applied.
+5. **Name the price you expect.** "This should be the Novo self-pay price — $199 for a first pen fill (new patients, through December 31, 2026), otherwise $349 for the pen, $149 for the 1.5 mg pill." If the quote is $1,300+, the Novo offer has not been applied.
 6. **Call GoodRx Advocates at 1-855-268-2822** (Mon–Sun, 7am–8pm CT, per GoodRx support) while you are still at the counter. The coupon-questions line in the September 2026 terms is 1-833-378-3696 — cited with the caveat that it does not appear in the January 2026 PDF.
 7. **Transfer, don't argue.** Ask the current pharmacy to transfer the prescription, or ask for a new e-script to a pharmacy that has confirmed stock and acceptance. Confirm both before you move.
 8. **Do not pay a surprise price.** The price can change between refills. Confirm the final price before you pay, every fill.
 
-What real users actually hit, honestly labelled: these failure modes come from secondary roundups (Telehealth.help, Dec 1–2, 2026), not first-hand Reddit reads — direct Reddit reads are policy-blocked, so no user quote here is presented as first-hand. Reported patterns: a $249 quote that became $349 after the scan; $1,400 at CVS and $620 at Kaiser quoted before the offer was applied; staff unfamiliar with the card; an eVoucher conflict (the manufacturer-sponsored automatic voucher is a different thing from a GoodRx coupon); a stale coupon, a wrong dose, or the wrong pharmacy location; the month-3 surprise, $199 to $349; and no retroactive refunds — RoenRx alone notes that a fill already paid cannot be re-run at the lower price. The month-3 surprise is the one this page can prevent outright: the $199 price covers two fills, and the third is $349.
+What real users actually hit, honestly labelled: these failure modes come from secondary roundups (Telehealth.help, Dec 1–2, 2026), not first-hand Reddit reads — direct Reddit reads are policy-blocked, so no user quote here is presented as first-hand. Reported patterns: a $249 quote that became $349 after the scan; $1,400 at CVS and $620 at Kaiser quoted before the offer was applied; staff unfamiliar with the card; an eVoucher conflict (the manufacturer-sponsored automatic voucher is a different thing from a GoodRx coupon); a stale coupon, a wrong dose, or the wrong pharmacy location; the month-3 surprise, $199 to $349; and no retroactive refunds — RoenRx alone notes that a fill already paid cannot be re-run at the lower price. The month-3 surprise is the one this page can prevent outright: the $199 price covers two fills, and the third is $349. And if the failure is not GoodRx at all — the card was the problem, not the coupon — read [the card's own failure modes, decoded reason by reason](/wegovy-savings-card/).
 
 ---
 
@@ -187,7 +187,7 @@ Your December action list, if you are filling through GoodRx: pull a fresh coupo
 ## §12 — GoodRx for Wegovy FAQ
 
 **1. Can I use GoodRx for Wegovy?**
-Yes — as a cash fill, with a valid prescription. GoodRx distributes Novo Nordisk's own self-pay price through more than 70,000 pharmacies: $199 a month for the first two fills of the 0.25 mg or 0.5 mg pen for new patients (redeemed and filled by December 31, 2026), then $349 a month ($399 for Wegovy HD), or $149–$299 a month for the pill by dose. It is not insurance, and it cannot be combined with insurance on the same fill. See §2.
+Yes — GoodRx works as a cash fill, and it needs a valid prescription. GoodRx distributes Novo Nordisk's own self-pay price through more than 70,000 pharmacies: $199 a month for the first two fills of the 0.25 mg or 0.5 mg pen for new patients (redeemed and filled by December 31, 2026), then $349 a month ($399 for Wegovy HD), or $149–$299 a month for the pill by dose. It is not insurance, and it cannot be combined with insurance on the same fill. See §2.
 
 **2. How much is Wegovy with a GoodRx coupon?**
 It depends on which coupon you pulled. The Novo price through GoodRx is $199 for the first two pen fills, then $349 a month, or $149–$299 a month for the pill. A plain GoodRx %-off coupon leaves roughly $1,000–$1,400 a month — one example is $1,619 retail down to $1,392. A four-figure GoodRx price means you pulled the discount coupon, not the Novo price. See §3.
@@ -211,14 +211,14 @@ No — one lane per fill, never both. GoodRx replaces insurance on that fill, an
 Contested — this page does not pick a side. GoodRx's public January 2026 terms say government beneficiaries are not eligible for the Novo offer even if they elect to self-pay; the September 2026 terms, as read by AM Rx in November 2026, allow cash use outside the plan. Confirm the current terms before you fill. The $25 Savings Offer is closed to Medicare either way, and the Medicare GLP-1 Bridge ($50 a month through December 31, 2027) accepts no coupons. See §9.
 
 **9. Does a GoodRx purchase count toward my deductible?**
-No. Money paid through a GoodRx coupon does not count toward your deductible or your out-of-pocket maximum, and it cannot be submitted for reimbursement. The HSA/FSA/HRA treatment of cash fills is plan-specific — RX Index alone splits it, and that split is 139 days old, so check your own plan's rules. See §8.
+No. Money paid through a GoodRx coupon does not count toward your deductible or your out-of-pocket maximum, and it cannot be submitted for reimbursement. The HSA/FSA/HRA treatment of cash fills is plan-specific — RX Index alone splits it (July 16, 2026), so check your own plan's rules. See §8.
 
 **10. What if my pharmacy says the GoodRx coupon didn't work?**
 Do not pay the quoted price. Work the checklist in §10 in order: confirm brand, form, strength and quantity; pull a fresh coupon; check whether insurance was billed by mistake; ask the pharmacist to re-enter the four codes and reprocess as cash; name the price you expect ($349 pen / $149 1.5 mg pill); call GoodRx Advocates at 1-855-268-2822 while you are at the counter; or transfer the prescription to a pharmacy that has confirmed stock and acceptance.
 
 ---
 
-## Closing
+## Pull the Right Coupon — and Confirm the Price
 
 GoodRx does not make Wegovy cheap. Novo Nordisk's price makes it $349, and GoodRx carries that price to a pharmacy near you — free, with no account and no membership. Your job on this page was one thing: pull the right coupon, not the plain discount one, and confirm the price before you pay. If the counter quotes four figures, the Novo offer has not been applied — do not pay it. Pull a fresh coupon before every refill, and if you are starting the pen, fill your first $199 fill by December 31, 2026. Prices checked December 2, 2026 against NovoCare and GoodRx; we re-check on January 1, 2027.
 
@@ -226,12 +226,12 @@ GoodRx does not make Wegovy cheap. Novo Nordisk's price makes it $349, and GoodR
 
 ## Sources (exact pages read — the WordPress build links these)
 
-- NovoCare — Wegovy Savings Offer: https://www.novocare.com/patient/medicines/wegovy/savings-offer.html (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to 83757, "Pricing to be updated after December 31, 2026")
+- [NovoCare — Wegovy Savings Offer](https://www.novocare.com/patient/medicines/wegovy/savings-offer.html) (re-checked Dec 2, 2026; $25 / $100 cap, $199 thru Dec 31, 2026, SAVE to 83757, "Pricing to be updated after December 31, 2026")
 - NovoCare — NovoCare Pharmacy home delivery (same self-pay prices, free delivery, 90-day fills; does not fill the Medicare GLP-1 Bridge; transfer phone 1-866-898-9368)
-- GoodRx — Wegovy cost article: https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage (crawled Oct 23, 2026; page updated Jan 22, 2026; prices match NovoCare; no deadline date, no per-dose pill breakdown in text)
-- GoodRx — Wegovy drug page: https://www.goodrx.com/wegovy (Dec 2, 2026: JS skeleton only, no extractable prices; ?zip=10001 returned HTTP 403 — no live read claimed)
+- [GoodRx — Wegovy cost article](https://www.goodrx.com/wegovy/wegovy-for-weight-loss-cost-coverage) (crawled Oct 23, 2026; page updated Jan 22, 2026; prices match NovoCare; no deadline date, no per-dose pill breakdown in text)
+- [GoodRx — Wegovy drug page](https://www.goodrx.com/wegovy) (Dec 2, 2026: JS skeleton only, no extractable prices; ?zip=10001 returned HTTP 403 — no live read claimed)
 - GoodRx — Offer Terms and Conditions, Jan 2026 v3 (PDF, direct open Dec 2, 2026; footer US25SEMO03559 January 2026; government-exclusion wording quoted verbatim in §9; price windows stale: $199 Nov 17, 2025–Mar 31, 2026; 4 mg $149 only thru Apr 15, 2026)
-- GoodRx — September 2026 coupon terms, as read by AM Rx (https://getamrx.com/weight-loss/goodrx-wegovy, read Nov 19, 2026; no public PDF found): $199 redeemed and filled by Dec 31, 2026; government cash-use allowance; help line 1-833-378-3696
+- [GoodRx — September 2026 coupon terms, as read by AM Rx](https://getamrx.com/weight-loss/goodrx-wegovy) (read Nov 19, 2026; no public PDF found): $199 redeemed and filled by Dec 31, 2026; government cash-use allowance; help line 1-833-378-3696
 - GoodRx — Coupons for Brand Drugs guide (reviewed Oct 13, 2026) and GoodRx support page (direct open Dec 2, 2026: Gold Individual $9.99/mo or $89.99/yr, Family $19.99/mo or $179.99/yr; Advocates 1-855-268-2822, Mon–Sun 7am–8pm CT)
 - Ozari Health — Wegovy FAQ, "As of December 1, 2026" (secondary live read: pill $149/$199/$299, pen $199/$349/$399; 4 mg $199)
 - CompareTheShot — price verified Nov 30, 2026 (secondary live read: GoodRx for Weight Loss $39/mo; pen from $349/mo; pill from $149/mo)
@@ -274,7 +274,7 @@ Anchor: "how to enrol in the card before your first fill, and the mail-in form i
 WHY TEST: this reader has just learned GoodRx and the card are one-per-fill and may be a card reader after all — the Savings Card page owns enrolment and its mail-in fallback, which this page does not rebuild.
 
 **Link 4 — §9 → `/wegovy-coupons/` (Hub)**
-Anchor: "Part D members' only priced route once the card is closed — what it costs over a year"
+Anchor: "the fallback when both GoodRx and the card are closed to you — the Bridge, and its monthly price"
 WHY TEST: this reader on a government plan has just learned the GoodRx rule is contested and the card is closed — their next question is the one priced route left, the Bridge, and what a year of it costs, which the Hub owns.
 
 **Link 5 — §10 → `/wegovy-savings-card/`**
