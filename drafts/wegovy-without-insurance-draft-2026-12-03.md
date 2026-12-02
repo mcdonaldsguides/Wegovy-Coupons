@@ -74,16 +74,8 @@ at all? 7. Is this offer a scam? 8. What do I do this week?
    carry the TRICARE paragraph (the Hub owns it) — but any January
    freshness pass must confirm no December 7 reference survives anywhere
    in the cluster.
-7. **GoodRx live drug page — still never rendered.** `goodrx.com/wegovy`
-   returned only a JS skeleton on Dec 2, 2026 (third consecutive failure)
-   and `?zip=10001` returned HTTP 403. This page claims NO live GoodRx
-   drug-page read. Owner live-browser check with a ZIP entered is
-   required before publish: read the 4 mg pill row, the $199 deadline as
-   displayed, and the Care fee on the live page.
-8. **TrumpRx live pages.** The text fetch shows only a starting price
-   ($199.00 pen, $149.00 pill) — no dose ladder, no Dec 31 date, no
-   $1,349.02 original price. Open both pages in a live browser to see
-   whether the rendered page shows more than the text fetch surfaces.
+7. **GoodRx live drug page — READ LIVE Dec 3, 2026 (owner's Chrome, ZIP 10001; PerimeterX block cleared).** Pen $199/$349/$399 and pill $149/$199/$299 confirmed — all match this page; prices "last updated 12/02/26". No GoodRx Gold Wegovy price (the word "Gold" does not appear in the page text); no coupon code (prices are the manufacturer offer); Care $19 a visit with membership, $39–$70 without.
+8. **TrumpRx live pages — READ LIVE Dec 3, 2026 (owner's Chrome).** The rendered pages show the full ladder: pen $199 first two fills (0–1 prior fills) then $349, HD $399, valid Nov 17, 2025–Dec 31, 2026; pill $149/$199/$299/$299, no end date; original price $1,349.02 on every strength; government beneficiaries excluded.
 9. **Bridge details that are snippet-only.** The $50 amount and the
    Jul 1, 2026 – Dec 31, 2027 dates are direct-open (CMS press release).
    The $50-not-counting-toward-deductible rule and the 28/30-day-only
@@ -401,12 +393,17 @@ NovoCare cannot be new anywhere. Confirm before you budget on $199.
 There is a third door with the same prices, and it is worth one paragraph
 because its front page misleads by omission: **TrumpRx.gov**, the federal
 price directory, shows the Wegovy pen at $199.00 and the pill at $149.00.
-Those are starting prices only — the pages as read show no dose ladder, no
-$349 or $399, no Dec 31 date, and no original price in the text. Same Novo
-self-pay prices through a federal coupon at a retail pharmacy, never
-cheaper — and a reader landing there sees "$199" with nothing telling them
-it is the new-patient starter price for the two lowest pen doses only. The
-ladder in §2 is the NovoCare ladder, and it is the one that governs.
+Those are starting prices only — the full ladder, read live on December 3,
+2026, is pen $199 for the first two fills of 0.25/0.5 mg (0–1 prior fills),
+then $349 for 1–2.4 mg and $399 for HD, offer valid November 17, 2025 –
+December 31, 2026, and pill $149/$199/$299/$299 with no end date stated;
+the original price is $1,349.02 on every strength. Same Novo self-pay
+prices through a federal coupon at a retail pharmacy, never cheaper — and
+one hard difference from GoodRx: TrumpRx excludes government beneficiaries
+outright, while GoodRx's self-pay offer allows cash use outside the plan.
+A reader landing there sees "$199" with nothing telling them it is the
+new-patient starter price for the two lowest pen doses only. The ladder in
+§2 is the NovoCare ladder, and it is the one that governs.
 
 If you are choosing pickup today, the door you walk through matters less
 than the coupon you pull — the GoodRx page owns that choice, and this page
@@ -927,7 +924,7 @@ we re-check on January 1, 2027.
   the card's cap)
 - [NovoCare — NovoCare Pharmacy home delivery](https://www.novocare.com/delivery/wegovy.html) (free delivery, transfer phone 1-866-898-9368, 90-day fills, does not fill Bridge prescriptions; re-checked Dec 2, 2026)
 - [NovoCare — Terms and Conditions of Use, NovoCare Pharmacy](https://www.novocare.com/eligibility/obesity-delivery.html) (delivery terms; cash/self-pay only, insurance not accepted; home-delivery "new patient" definition; ship by Jan 31, 2027; direct open Dec 2, 2026)
-- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — starting prices $199.00 / $149.00 only, direct open Dec 2, 2026; full ladder via secondary reads (GovFacts Sep 30, 2026; PepVault Nov 30, 2026; CareAnytime Oct 30, 2026)
+- [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — live read Dec 3, 2026, owner's Chrome: pen $199 first two fills (0–1 prior fills) then $349, HD $399, valid Nov 17, 2025–Dec 31, 2026; pill $149/$199/$299/$299, no end date; original price $1,349.02; government beneficiaries excluded
 - [CMS — Medicare GLP-1 Bridge press release, Jul 1, 2026](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications) ($50/month, Jul 1, 2026 – Dec 31, 2027; direct open Dec 2, 2026)
 - [CMS — Medicare GLP-1 Bridge hub](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) and Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF) — $50 not counting toward deductible/TrOOP and 28/30-day-only fills via search snippet only; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
 - [IRS — Publication 502 (2025), Medical and Dental Expenses](https://www.irs.gov/publications/p502) ("Medicines" and "Weight-Loss Program" wording quoted verbatim in §8; direct open Dec 3, 2026)
