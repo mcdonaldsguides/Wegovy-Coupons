@@ -46,16 +46,17 @@ Cream `#FBF8F1`, Gold `#B7791F` (savings figures only), Ink `#1C2A22`.
 Georgia serif headlines, system sans body. One shared stylesheet:
 `assets/style.css`. No JavaScript, no tracking, no popups, no countdowns.
 
-## Status: DRAFT — not live
+## Status: LIVE — launched December 3, 2026
 
-- GitHub Pages is **not** enabled yet and there is **no live site**.
-  Pages enablement + custom-domain verification is a separate step
-  after this push.
-- Every page carries `<meta name="robots" content="noindex, nofollow">`
-  until launch, so the draft is not indexed.
-- Each draft still has [VERIFY BEFORE PUBLISH] items to clear
-  (author/reviewer real names, live GoodRx drug page, Jan 1 2027
-  NovoCare re-check, and more — see the top of each file in `drafts/`).
+- GitHub Pages enabled December 3, 2026 (Deploy from branch `main`, `/` root).
+- The `noindex` meta tags and the DRAFT banner were removed at launch;
+  all 9 pages are indexable. `robots.txt` allows all + lists the sitemap.
+- Custom domain `wgvcoupons.us` is configured via the `CNAME` file; DNS
+  on the registrar must point at GitHub Pages IPs (185.199.108/109/110/
+  111.153) with `www` CNAME to `mcdonaldsguides.github.io` before the
+  domain serves.
+- Remaining calendar items: TRICARE paragraph retire (Dec 8, 2026),
+  NovoCare re-check (Jan 1, 2027), Medicaid 8-state re-check at publish.
 
 ## Preview locally
 
@@ -65,12 +66,11 @@ python3 -m http.server 8000
 # open http://localhost:8000/
 ```
 
-## Launch checklist (owner)
+## Launch checklist (owner) — done December 3, 2026 except DNS
 
-1. Review the 4 pages and clear every draft's verify items.
-2. Confirm the team byline and the medical-review wording (no clinician review is claimed).
-3. Enable GitHub Pages (Settings → Pages → Deploy from branch `main`, `/` root).
-4. Verify the custom domain `wgvcoupons.us` in Pages settings.
-5. Set DNS on the registrar: A records to GitHub Pages IPs (and remove
-   any conflicting records) so `wgvcoupons.us` points at GitHub Pages.
-6. Remove the `noindex` meta tags and the DRAFT banner at launch.
+1. ~~Review the 4 pages and clear every draft's verify items.~~ Done — all 4 review rounds + live checks (PAP, GoodRx drug page ZIP 10001, Sept 2026 terms, TrumpRx, Medicaid) complete Dec 3, 2026.
+2. ~~Confirm the team byline and the medical-review wording.~~ Done — "By the wgvcoupons.us team", no clinician review claimed.
+3. ~~Enable GitHub Pages.~~ Done Dec 3, 2026 via the Pages API.
+4. ~~Verify the custom domain `wgvcoupons.us`.~~ Configured via `CNAME`; GitHub verifies it once DNS points at GitHub Pages.
+5. **Set DNS on the registrar (owner step):** A records 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153, `www` CNAME to `mcdonaldsguides.github.io`. Remove the registrar's current A records (198.18.87.167/168) first.
+6. ~~Remove the `noindex` meta tags and the DRAFT banner.~~ Done at launch.
