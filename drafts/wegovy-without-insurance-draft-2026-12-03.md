@@ -104,7 +104,7 @@ Prices on this page come from the official pages listed under Sources; where sou
 
 There is no coupon code for Wegovy without insurance — Novo Nordisk
 publishes none, and the self-pay price IS the discount. What this page does
-instead is build the year for you, month by month, so the price that
+instead is build the year without insurance for you, month by month, so the price that
 surprises everyone — month 3 — never surprises you. The pen starts at $199
 a month for two fills only, then $349 a month from the third fill. The pill
 starts at $149 a month for 1.5 mg and climbs with the dose to $299 a month
@@ -172,6 +172,23 @@ the brand on the card — and the check takes a minute against your plan's
 formulary or Summary Plan Description.
 
 [whether your plan covers Wegovy after all](/wegovy-coupons/)
+
+## What Does Wegovy Cost Per Month?
+
+Without insurance, Wegovy costs $199 a month for the first two pen fills — 0.25 mg or 0.5 mg, new patients, filled by December 31, 2026 — then $349 a month for the standard pen, or $149 to $299 a month for the pill by dose. The price changes in month 3: the pen steps up to $349, and the pill reaches $299 at 9 mg.
+
+Every month price below is one box of 4 pens for the pen (28 days) or one bottle of 30 tablets for the pill.
+
+| Form and dose | Month 1 | Month 3 | 12 fills |
+|---|---|---|---|
+| Pen, 0.25 or 0.5 mg starter, then standard | $199 | $349 | $3,888 |
+| Pen HD, 7.2 mg | $399 | $399 | $4,788 |
+| Pill, 1.5 mg | $149 | $149 | $1,788 |
+| Pill, 4 mg | $199 | $199 | $2,388 |
+| Pill, 9 or 25 mg | $299 | $299 | $3,588 |
+| Pill, rising 1.5 mg, then 4 mg, then 9 mg | $149 | $299 | $3,338 |
+
+The year is where the month price becomes a budget. Twelve pen fills with the $199 intro come to $3,888; without the intro, $4,188. The pill's worked ladder — 1.5 mg, then 4 mg, then 9 mg from month 3 — comes to $3,338, $550 less than the pen on drug price alone. Plan the year on what month 3 costs, not on what month 1 costs: $349 for the pen, $299 for the 9 mg pill, $399 for HD. Your prescriber chooses the form and the strength; the table above only prices them.
 
 ---
 
@@ -414,7 +431,7 @@ the new pharmacy, not a transfer.
 
 ---
 
-## §6 — What Does GoodRx Actually Change for Someone With No Coverage?
+## §6 — What Does GoodRx Actually Change for Someone Without Insurance?
 
 > Through GoodRx, the Wegovy cash price is Novo's own self-pay price — $199 for the first two pen fills through December 31, 2026, then $349, or $149–$299 for the pill — at more than 70,000 pharmacies. A plain GoodRx discount coupon is a different product and still leaves roughly $1,000–$1,400 a month. (NovoCare and GoodRx, December 2, 2026.)
 
