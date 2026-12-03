@@ -403,7 +403,7 @@ decide eligibility, not this page. **Honest gap: no first-hand user report of
 a $50 Bridge fill was found in our research — do not take our word that the
 Bridge works smoothly; ask your prescriber and pharmacy what they have seen.**
 
-**Medicaid: eight states cover Wegovy, dated November 6, 2026.** As of November 6, 2026, eight state Medicaid programmes covered Wegovy for weight loss: Delaware, Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee and Virginia (Michigan and Virginia for severe obesity only). Missouri and Wisconsin cover Zepbound for weight loss but not Wegovy. Seven programmes ended weight-loss coverage during 2026: California, New Hampshire, Pennsylvania and South Carolina on January 1, and Utah, Massachusetts and Rhode Island mid-year — so any list without a date is a stale list. Each of the eight programmes requires prior authorisation before it pays. Check your own state's drug list before you act on this paragraph: Delaware is the weakest link in it, with one tracker reporting that its documents conflict. Never read "Medicaid doesn't cover Wegovy" without "for weight loss" and the state name — a "no" state may still cover Wegovy for heart or MASH use.
+**Medicaid: eight states cover Wegovy, dated November 6, 2026, re-checked December 3, 2026.** As of November 6, 2026, eight state Medicaid programmes covered Wegovy for weight loss: Delaware, Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee and Virginia (Michigan and Virginia for severe obesity only). Missouri and Wisconsin cover Zepbound for weight loss but not Wegovy. Seven programmes ended weight-loss coverage during 2026: California, New Hampshire, Pennsylvania and South Carolina on January 1, and Utah on June 30, Massachusetts on July 3 and Rhode Island on October 1, 2026 — so any list without a date is a stale list. Each of the eight programmes requires prior authorisation before it pays. Check your own state's drug list before you act on this paragraph: Delaware is the weakest link in it, with one tracker reporting that its documents conflict. Never read "Medicaid doesn't cover Wegovy" without "for weight loss" and the state name — a "no" state may still cover Wegovy for heart or MASH use.
 
 **VA / TRICARE, in brief.** VA covers Wegovy only as a non-formulary drug
 under its Criteria for Use. TRICARE covers with prior authorisation and step
@@ -706,6 +706,7 @@ January 1, 2027.
   licence checks (§10)
 - Military.com, Nov 30, 2026 — TRICARE For Life / Part D Dec 7, 2026
   deadline (secondary reporting citing TRICARE's Part D page)
+- [ForwardHealth (Wisconsin Medicaid) — Update 2026-15, Jul 1, 2026 PDL changes](https://www.forwardhealth.wi.gov/kw/pdf/2026-15.pdf) — Zepbound and Foundayo preferred weight-management agents with PA; Wegovy approved only for MACE, MASH, or pediatric (12–17) obesity; direct open Dec 3, 2026, cross-checked in the live Drug Search
 - Dose GLP-1 (Nov 17, 2026), RefillMath (Nov 1, 2026), Metabolic Moms
   (Oct 2026), Peptide Debrief (Oct 2026) — four checkers of NovoCare's
   Jan 1, 2026 PAP product list (§6 PAP paragraph)
