@@ -32,12 +32,7 @@ page links to it instead of rebuilding it.
    and every competing guide prints them — but this page must frame them as
    "the numbers printed on your card," never as officially published figures.
    Do not present them as verified from a direct NovoCare open.
-3. **Online enrolment form fields.** The NovoCare savings-page form is
-   JavaScript-rendered and did not surface in a text fetch (only "*Indicates
-   required field." appeared). Third-party walkthroughs (Nov 2026) say it
-   asks for email, date of birth, US-resident confirmation, a
-   government-insurance question, name and ZIP. Owner must confirm the field
-   list in a live browser before this page prints it as fact.
+3. **Online enrolment form fields — PARTLY CONFIRMED live Dec 3, 2026 (cloud browser).** The form is a 3-step wizard (Eligibility / About me / Finish), no login. Step 1 asks "Who are you requesting a savings offer for?" (Myself / a child or adolescent aged 12–17). Steps 2–3 stay gated until Step 1 is answered, so their fields are still unread — the walkthrough list (email, date of birth, US-resident confirmation, government-insurance question, name and ZIP) stays reported, not confirmed. The MASH variant's Step 1 asks the government-insurance question first (FEHB / ACA / state-employee plans are NOT government plans for this offer). §4 note updated.
 4. **Confirmation contents / delivery time / wallet save.** No official page
    states what the enrolment confirmation contains, how long the digital
    offer takes to arrive, or whether it can be saved to Apple Wallet /
@@ -269,8 +264,7 @@ your digital savings offer and optional refill reminders (message and data
 rates may apply; text HELP for help, STOP to quit; SMS enrolment requires
 US residency and age 18+). Or fill out the online form on the NovoCare
 savings page — "Text SAVE to 83757 or fill out the form below to get your
-offer." *[Form fields, reported not confirmed: the online form is not readable in full from outside NovoCare's page — third-party walkthroughs (Nov 2026) say it asks for email, date of birth, US-resident confirmation, a government-insurance question, name and ZIP. Treat that list as reported until you see the form yourself. Confirm the field list in a live browser before
-treating it as fact — see [VERIFY BEFORE PUBLISH] item 3.]*
+offer." *[Form fields, partly confirmed live Dec 3, 2026 (cloud browser): the form is a 3-step wizard (Eligibility / About me / Finish). Step 1 asks "Who are you requesting a savings offer for?" (Myself / a child or adolescent aged 12–17). Steps 2–3 stay gated until Step 1 is answered, so their fields are still unread. Third-party walkthroughs (Nov 2026) say the later steps ask for email, date of birth, US-resident confirmation, a government-insurance question, name and ZIP — treat that list as reported. The MASH variant's Step 1 asks the government-insurance question first (FEHB / ACA / state-employee plans are NOT government plans for this offer). Full field list still open in verify item 3.]*
 
 **Step 3 — Agree to the terms.** Novo requires limited information to
 complete enrolment, and your agreement to the consents on the next page is
