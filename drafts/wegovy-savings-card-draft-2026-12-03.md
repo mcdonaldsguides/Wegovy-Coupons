@@ -107,7 +107,7 @@ pharmacy says it didn't work, and how to claim by mail when the card cannot
 run. If you don't know which lane you are in yet — covered commercial
 insurance, no coverage, or Medicare — check that first, because the card
 pays a different price in each lane, and in one of them it pays nothing at
-all.
+all. At the counter, most people hand over $49 or $50, not $25: a $150 plan charge minus the card's $100 leaves $50.
 
 *Please read this first. Wegovy is a prescription medicine. You need a valid
 prescription from your prescriber, and only your prescriber — with your
@@ -353,7 +353,7 @@ against that.
 > With commercial insurance covering Wegovy, the Wegovy Savings Offer pays as little as $25 monthly, subject to a maximum saving of $100 monthly, $200 for two months, or $300 for three months, with no end date announced. You pay $25 only if your plan charge is $125 or less; $150 leaves you paying $50, and $300 leaves you paying $200.
 
 **$25 is the floor, not the price — work out your number before you enrol,
-not after.** The card's ceiling is $100 a month, which puts $25 within reach only when your plan leaves $125 or less on the table. At the counter, most people hand over $49 or $50, not $25: a $150 plan charge minus the card's $100 leaves $50. Treat $25 as the floor the card can reach, not the amount it usually lands on. **Plan for $50; $25 is the lucky outcome, not the promise.**
+not after.** The card's ceiling is $100 a month, which puts $25 within reach only when your plan leaves $125 or less on the table. Treat $25 as the floor the card can reach, not the amount it usually lands on. **Plan for $50; $25 is the lucky outcome, not the promise.**
 That is the number to put in your budget, not the headline. (One reader's story, via a
 roundup, not a verified receipt: their price went from $32 to $157 in
 January 2026, when the cap was cut from $225 to $100 — the cap change is
