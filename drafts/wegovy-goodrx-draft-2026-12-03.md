@@ -31,6 +31,8 @@ By the wgvcoupons.us team · Prices checked December 3, 2026 against NovoCare an
 
 We read the page that publishes each price, and we say when we could not read it. NovoCare's Savings Offer page is the authority for every dollar figure on this page — GoodRx distributes Novo's prices, it does not set them, so when GoodRx and NovoCare disagree, NovoCare wins. GoodRx's own drug page (`goodrx.com/wegovy`) was read live on December 3, 2026 (owner's Chrome, ZIP 10001; prices last updated 12/02/26) — pen $199/$349/$399 and pill $149/$199/$299 confirmed, no Gold price, no coupon code. The figures rest on NovoCare, GoodRx's cost article, and its September 2026 coupon terms, each cited as such. We never quote coupon-aggregator sites, telehealth marketing, or social media as price sources. A month of the pen is one box — four pens, 28 days — and a month of the pill is one bottle of 30 tablets; that is the quantity every price on this page is quoted for.
 
+Two live-read facts from December 3, 2026 are worth knowing before their sections: the September 2026 terms open the self-pay offer to government-plan patients paying cash outside the plan — no reimbursement, no deductible or TrOOP credit (§9) — and Care visits are $19 with a membership, $39–$70 without, with the all-in month totals in §7 running $188 for the 1.5 mg pill to $438 for Wegovy HD.
+
 ---
 
 ## §1 — What Does GoodRx Actually Sell You When You Search "Wegovy"?
