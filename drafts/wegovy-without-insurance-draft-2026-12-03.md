@@ -60,9 +60,7 @@ at all? 7. Is this offer a scam? 8. What do I do this week?
 4. **HSA/FSA verification.** IRS Publication 502 (2025) wording was read
    direct on irs.gov on December 3, 2026 and is quoted verbatim in §8.
    The 2026 limits (HSA $4,400 self-only / $8,750 family, +$1,000 at 55+;
-   FSA $3,400) rest on IRS Revenue Procedures 2025-19 / 2025-32 via
-   agreeing secondary reads, not a direct open — cite them as such, and
-   confirm the administrator's own letter-of-medical-necessity practice
+   FSA $3,400 / $680 carryover) are CONFIRMED by direct open of the IRS PDFs Dec 3, 2026 (Rev. Proc. 2025-19: HSA $4,400/$8,750, HDHP deductible $1,700/$3,400, OOP max $8,500/$17,000; Rev. Proc. 2025-32 §4.15: FSA $3,400, carryover $680). The $1,000 catch-up is statutory (IRC §223(b)(3)), not in Rev. Proc. 2025-19. Note: $3,400 is also the HDHP family minimum deductible — same number, different rule; the page never conflates them. Still open: confirm the administrator's own letter-of-medical-necessity practice
    before the page states any single rule about it.
 5. **Jan 1, 2027 NovoCare re-check.** The $199 pen intro ends
    December 31, 2026 and NovoCare says "Pricing to be updated after
@@ -76,11 +74,7 @@ at all? 7. Is this offer a scam? 8. What do I do this week?
    in the cluster.
 7. **GoodRx live drug page — READ LIVE Dec 3, 2026 (owner's Chrome, ZIP 10001; PerimeterX block cleared).** Pen $199/$349/$399 and pill $149/$199/$299 confirmed — all match this page; prices "last updated 12/02/26". No GoodRx Gold Wegovy price (the word "Gold" does not appear in the page text); no coupon code (prices are the manufacturer offer); Care $19 a visit with membership, $39–$70 without.
 8. **TrumpRx live pages — READ LIVE Dec 3, 2026 (owner's Chrome).** The rendered pages show the full ladder: pen $199 first two fills (0–1 prior fills) then $349, HD $399, valid Nov 17, 2025–Dec 31, 2026; pill $149/$199/$299/$299, no end date; original price $1,349.02 on every strength; government beneficiaries excluded.
-9. **Bridge details that are snippet-only.** The $50 amount and the
-   Jul 1, 2026 – Dec 31, 2027 dates are direct-open (CMS press release).
-   The $50-not-counting-toward-deductible rule and the 28/30-day-only
-   fills rest on the CMS FAQ/pharmacy documents via search snippet only
-   — confirm by direct open before this page states either as a CMS fact.
+9. **Bridge details — CONFIRMED by direct open Dec 3, 2026 (cloud browser).** The $50 amount and the Jul 1, 2026 – Dec 31, 2027 dates are direct-open (CMS press release). The $50-not-counting rule is confirmed in the June 10, 2026 Expectations PDF (Q3: no part of the $50 copay counts toward TrOOP; $245 net price) and the deductible wording on the CMS Information for Pharmacies FAQ (last modified Aug 17, 2026). The 28/30-day-only rule is on the Pharmacies FAQ — it is NOT in the June 10 PDF (all 7 pages read). Sources entry updated to cite the Pharmacies page for the 28-day rule.
 10. **Any price not confirmed on an official page is NOT printed as fact
     here.** That includes: any 2027 self-pay price (none published), the
     90-day $199 intro price (the intro is defined per 28-day fill — no
@@ -502,7 +496,7 @@ Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee, and
 Virginia** (Michigan and Virginia for severe obesity only, per the
 trackers). Wegovy is not covered in Missouri or Wisconsin — those two states cover Zepbound for weight loss instead. Seven programmes ended weight-loss coverage during 2026 —
 California, New Hampshire, Pennsylvania and South Carolina on January 1,
-and Utah, Massachusetts and Rhode Island mid-year — so any list without a
+and Utah on June 30, Massachusetts on July 3 and Rhode Island on October 1, 2026 — so any list without a
 date is a stale list. Prior authorisation comes first in all eight programmes — none of them pays without it.
 Before you act on this paragraph, check your own state's drug list — Delaware's documents conflict according to one tracker, so it is the least certain entry here. And never read "Medicaid doesn't cover Wegovy" without "for weight
 loss" and the state name — a "no" state may still cover Wegovy for a
@@ -589,9 +583,8 @@ for self-pay fills, and bar applying self-pay costs toward a deductible —
 those are Novo's rules, and the HSA/FSA rules sit beside them, not around
 them.
 
-The limits for 2026 (IRS Revenue Procedures 2025-19 / 2025-32, via agreeing
-secondary reads): **HSA $4,400 self-only / $8,750 family, plus $1,000
-catch-up at age 55+; health FSA $3,400** employee salary reduction per plan
+The limits for 2026 (IRS Revenue Procedures 2025-19 / 2025-32, direct open Dec 3, 2026): **HSA $4,400 self-only / $8,750 family, plus $1,000
+catch-up at age 55+ (Internal Revenue Code §223(b)(3)); health FSA $3,400** employee salary reduction per plan
 year, with a $680 maximum carryover only if the plan allows one. What the
 caps mean against a Wegovy year — arithmetic, not advice: a $3,400 FSA
 election covers the $3,338 pill-ladder year almost exactly ($62 headroom)
@@ -926,11 +919,11 @@ we re-check on January 1, 2027.
 - [NovoCare — Terms and Conditions of Use, NovoCare Pharmacy](https://www.novocare.com/eligibility/obesity-delivery.html) (delivery terms; cash/self-pay only, insurance not accepted; home-delivery "new patient" definition; ship by Jan 31, 2027; direct open Dec 2, 2026)
 - [TrumpRx.gov — Wegovy pen](https://trumprx.gov/p/wegovy) and [TrumpRx.gov — Wegovy pill](https://trumprx.gov/p/wegovy-pill) — live read Dec 3, 2026, owner's Chrome: pen $199 first two fills (0–1 prior fills) then $349, HD $399, valid Nov 17, 2025–Dec 31, 2026; pill $149/$199/$299/$299, no end date; original price $1,349.02; government beneficiaries excluded
 - [CMS — Medicare GLP-1 Bridge press release, Jul 1, 2026](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications) ($50/month, Jul 1, 2026 – Dec 31, 2027; direct open Dec 2, 2026)
-- [CMS — Medicare GLP-1 Bridge hub](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) and Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF) — $50 not counting toward deductible/TrOOP and 28/30-day-only fills via search snippet only; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
+- [CMS — Medicare GLP-1 Bridge hub](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) (last modified Jul 13, 2026), [Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF)](https://www.cms.gov/files/document/medicare-glp-1-bridge-expectations-faqs.pdf) (Q3: no part of the $50 copay counts toward TrOOP; $245 net price), and [Information for Pharmacies](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-pharmacies) (last modified Aug 17, 2026 — Part D deductible does not apply; 28- or 30-day fills only, no 60/90-day or partial fills) — all direct opens Dec 3, 2026; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
+- [ForwardHealth (Wisconsin Medicaid) — Update 2026-15, Jul 1, 2026 PDL changes](https://www.forwardhealth.wi.gov/kw/pdf/2026-15.pdf) — Zepbound and Foundayo preferred weight-management agents with PA; Wegovy approved only for MACE, MASH, or pediatric (12–17) obesity; direct open Dec 3, 2026, cross-checked in the live Drug Search
 - [IRS — Publication 502 (2025), Medical and Dental Expenses](https://www.irs.gov/publications/p502) ("Medicines" and "Weight-Loss Program" wording quoted verbatim in §8; direct open Dec 3, 2026)
 - IRS Revenue Procedures 2025-19 (2026 HSA limits) / 2025-32 (2026 FSA
-  $3,400 / $680 carryover) — via multiple agreeing secondary reads,
-  Dec 3, 2026
+  $3,400 / $680 carryover) — direct open of the IRS PDFs Dec 3, 2026
 - Novo Nordisk — press release Mar 31, 2026 (multi-month subscription:
   pen $329/$299/$249, pill 9/25 mg $289/$269/$249, HD excluded;
   "saves up to $1,200/year") — official, via file 04 §9.8
@@ -1286,9 +1279,4 @@ draft.
 
 ### Remaining gates (see [VERIFY BEFORE PUBLISH] at the top)
 
-Author/reviewer names; PAP live-browser read; Medicaid 8-state re-check
-against state PDLs; HSA/FSA limits + LOMN administrator practice;
-Jan 1, 2027 NovoCare re-check; TRICARE Dec 7 retire (Dec 8); GoodRx live
-drug page with ZIP; TrumpRx live pages; Bridge snippet-only details
-(deductible treatment, 28/30-day-only fills); cross-post anchor audit;
-schema matching visible text.
+DONE Dec 3, 2026: PAP live-browser read (Wegovy NOT on the 2026 PAP list); Medicaid 8-state re-check against state PDLs/trackers; HSA/FSA limits (direct open of the IRS PDFs); GoodRx live drug page with ZIP 10001; TrumpRx live pages; Bridge details (direct open — Pharmacies FAQ for deductible + 28/30-day rules). Author/reviewer names — RESOLVED (team byline, owner decision Dec 3). Still open: LOMN administrator practice; Jan 1, 2027 NovoCare re-check; TRICARE Dec 7 retire (Dec 8); cross-post anchor audit; schema matching visible text.
