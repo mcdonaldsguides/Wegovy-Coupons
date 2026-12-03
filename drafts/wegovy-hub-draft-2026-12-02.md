@@ -72,7 +72,7 @@ Novo Nordisk publishes no promo code. If your plan doesn't cover Wegovy, or
 you have no insurance, the same offer gives you Novo's self-pay price: $199
 a month for the first two fills of the 0.25 mg or 0.5 mg pen for new patients,
 then $349 a month for the standard pen ($399 for Wegovy HD), or $149–$299 a
-month for the pill by dose. The $199 intro ends December 31, 2026 — it must
+month for the pill by dose. If you are in the $25 lane instead, plan on paying around $50 when you pick the medicine up, not $25 — the $100 cap is why, and §3 shows the arithmetic. The $199 intro ends December 31, 2026 — it must
 be redeemed and filled by that date. Medicare, Medicaid, VA, DOD and TRICARE
 enrollees cannot use the $25 lane; eligible Medicare Part D members have a
 separate $50-a-month route, the Medicare GLP-1 Bridge, through December 31,
@@ -383,25 +383,12 @@ with prices attached.
 
 | Route | Who | What you pay | What it does not do |
 |---|---|---|---|
-| Medicare GLP-1 Bridge | Eligible Medicare Part D members, weight-loss use only (see gates below) | $50/month, Jul 1, 2026 – Dec 31, 2027 | $50 does not count toward Part D deductible or out-of-pocket cap; Extra Help does not reduce it; no coupon stacks on it; NovoCare home delivery does not fill Bridge prescriptions |
+| Medicare GLP-1 Bridge | Eligible Medicare Part D members, weight-loss use only (see gates below) | $50/month, Jul 1, 2026 – Dec 31, 2027 | $50 does not count toward Part D deductible, out-of-pocket cap or TrOOP; Extra Help does not reduce it; no coupon stacks on it; NovoCare home delivery does not fill Bridge prescriptions |
 | Normal Part D coverage | Medicare Part D members whose Wegovy is for a non-weight-loss use (for example heart-risk reduction) | Normal Part D cost-sharing, which DOES count toward the cap | The Bridge's $50 price does not apply here — which door applies depends on the use on the claim, not on the drug |
 
-**The Bridge gates, in brief.** You must be 18 or older with Medicare Part
-D, and meet one BMI path: 35 or higher alone; 30 or higher plus heart failure
-with preserved ejection fraction, uncontrolled hypertension, or chronic kidney
-disease stage 3a or higher; or 27 or higher plus prediabetes, a prior heart
-attack or stroke, or symptomatic peripheral artery disease. You are NOT
-Bridge-eligible if you have type 2 diabetes, moderate-to-severe sleep apnoea,
-or fatty liver disease/MASH, or if you are already eligible for a GLP-1
-through your Part D plan — those go through Part D, not the Bridge. There is
-no enrolment form: your prescriber sends the prescription for weight
-management (ask them to send it to the Bridge for weight management, with the
-diagnosis code), the pharmacy routes it, and the decision comes within about
-72 hours. The prescriber may resubmit for re-review if it is not approved.
-These are CMS gates, not self-assessment — your prescriber and pharmacy
-decide eligibility, not this page. **Honest gap: no first-hand user report of
-a $50 Bridge fill was found in our research — do not take our word that the
-Bridge works smoothly; ask your prescriber and pharmacy what they have seen.**
+**The Bridge gates, and how a fill runs.** You must be 18 or older with Medicare Part D, and meet one BMI path: 35 or higher alone; 30 or higher plus heart failure with preserved ejection fraction, uncontrolled hypertension, or chronic kidney disease stage 3a or higher; or 27 or higher plus prediabetes, a prior heart attack or stroke, or symptomatic peripheral artery disease. You are NOT Bridge-eligible if you have type 2 diabetes, moderate-to-severe sleep apnoea, or fatty liver disease/MASH, or if you are already eligible for a GLP-1 through your Part D plan — those go through Part D, not the Bridge. There is no enrolment form. Your prescriber sends the prescription for weight management, with the diagnosis code, to a retail pharmacy — NovoCare home delivery does not fill Bridge prescriptions — and the pharmacy routes it through the Bridge, outside the Part D benefit flow; the decision comes within about 72 hours, and your prescriber may resubmit it for re-review if it is not approved. Each fill is a single 28- or 30-day supply only: no 60- or 90-day fills, and no partial fills. The $50 you pay does not count toward your Part D deductible, your out-of-pocket cap, or TrOOP, and Extra Help does not reduce it. Which door you take depends on the use on the claim: weight loss goes through the Bridge at $50 a month through December 31, 2027; a non-weight-loss use, such as heart-risk reduction, goes through normal Part D cost-sharing instead, and the $50 price does not apply there. These are CMS gates, not self-assessment — your prescriber and pharmacy decide eligibility, not this page. **Honest gap: no first-hand user report of a $50 Bridge fill was found in our research — do not take our word that the Bridge works smoothly; ask your prescriber and pharmacy what they have seen.**
+
+**Before you go, check whether the Bridge covers you at medicare.gov/glp1bridge, and take the same question to the counter: is this fill going through the Bridge for weight management, or through normal Part D? The use on the claim decides the door — and if the pharmacy quotes anything other than $50 for a Bridge fill, ask them which door the claim went through before you pay.**
 
 **Medicaid: eight states cover Wegovy, dated November 6, 2026, re-checked December 3, 2026.** As of November 6, 2026, eight state Medicaid programmes covered Wegovy for weight loss: Delaware, Kansas, Michigan, Minnesota, Mississippi, North Carolina, Tennessee and Virginia (Michigan and Virginia for severe obesity only). Missouri and Wisconsin cover Zepbound for weight loss but not Wegovy. Seven programmes ended weight-loss coverage during 2026: California, New Hampshire, Pennsylvania and South Carolina on January 1, and Utah on June 30, Massachusetts on July 3 and Rhode Island on October 1, 2026 — so any list without a date is a stale list. Each of the eight programmes requires prior authorisation before it pays. Check your own state's drug list before you act on this paragraph: Delaware is the weakest link in it, with one tracker reporting that its documents conflict. Never read "Medicaid doesn't cover Wegovy" without "for weight loss" and the state name — a "no" state may still cover Wegovy for heart or MASH use.
 
@@ -662,6 +649,9 @@ price comparison only — which form you use is your prescriber's decision,
 not a price choice, and telehealth or membership fees can erase the gap,
 so compare your all-in monthly total, not the headline drug price. See §6.
 
+**15. How do I actually get the $50 Medicare Bridge price at the pharmacy?**
+Ask your prescriber to send the prescription for weight management, with the diagnosis code, to the Bridge — there is no enrolment form. The pharmacy routes it and the decision comes within about 72 hours. Each fill is a single 28- or 30-day supply only — no 60- or 90-day fills, no partial fills — and you pay $50 a month for weight loss only, through December 31, 2027. None of the $50 counts toward your Part D deductible or out-of-pocket cap, and the Part D deductible does not apply to it. If the pharmacy quotes anything other than $50, ask which door the claim went through: weight loss goes through the Bridge, heart-risk reduction goes through normal Part D. See §7.
+
 ---
 
 ## What To Do Next
@@ -688,6 +678,7 @@ January 1, 2027.
   delivery; does not fill Bridge prescriptions)
 - [CMS — Medicare GLP-1 Bridge press release, Jul 1, 2026](https://www.cms.gov/newsroom/press-releases/cms-launches-medicare-glp-1-bridge-expanding-access-glp-1-medications) ($50/month,
   Jul 1, 2026 – Dec 31, 2027) and [Medicare.gov/glp1bridge](https://www.medicare.gov/glp1bridge)
+- [CMS — Medicare GLP-1 Bridge hub](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge) (last modified Jul 13, 2026), [Expectations & FAQs for Part D Sponsors (Jun 10, 2026 PDF)](https://www.cms.gov/files/document/medicare-glp-1-bridge-expectations-faqs.pdf) (Q3: no part of the $50 copay counts toward TrOOP; $245 net price), and [Information for Pharmacies](https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge/information-pharmacies) (last modified Aug 17, 2026 — Part D deductible does not apply; 28- or 30-day fills only, no 60/90-day or partial fills) — all direct opens Dec 3, 2026; BIN 028918 / PCN MEDDGLP1BR in the FAQ PDF
 - CMS — Medicare Drug Price Negotiation, Negotiated Prices for IPAY 2027
   ($274 per 30-day supply; Wegovy 2.4 mg 4-pen package $385.63)
 - CMS — CY 2027 Rate Announcement, Attachment V (2026 deductible $615 /
